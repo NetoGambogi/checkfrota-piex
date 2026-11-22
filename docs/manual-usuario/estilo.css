@@ -1,0 +1,573 @@
+/* Manual do Usuário CheckFrota — mesmas cores e fonte do app (Resources/Styles/LightTheme.xaml). */
+
+:root {
+    --marinho: #0A1330;      /* HeaderBg */
+    --azul: #3D4FE0;         /* Accent */
+    --azul-suave: #E3E7FD;   /* AccentSoftBg */
+    --cartao: #F1F2F4;       /* CardBg */
+    --campo: #F8F9FB;
+    --borda: #E2E4E9;
+    --texto: #1F2430;
+    --texto-2: #6B7280;
+    --verde: #16A34A;
+    --verde-suave: #DCFCE7;
+    --ambar: #B45309;
+    --ambar-suave: #FEF3C7;
+    --vermelho: #DC2626;
+    --vermelho-suave: #FBE3E3;
+    --laranja: #EB6834;      /* destaque das marcações (contrasta com o azul do app) */
+}
+
+@page {
+    size: A4;
+    margin: 18mm 17mm 20mm 17mm;
+
+    @bottom-left {
+        content: "CheckFrota · Manual do Usuário";
+        font: 8pt "Open Sans", "Segoe UI", sans-serif;
+        color: #6B7280;
+    }
+
+    @bottom-right {
+        content: counter(page);
+        font: 600 9pt "Open Sans", "Segoe UI", sans-serif;
+        color: #0A1330;
+    }
+}
+
+@page capa {
+    margin: 0;
+
+    @bottom-left { content: none; }
+    @bottom-right { content: none; }
+}
+
+.avisos-exemplo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3mm;
+}
+
+.avisos-exemplo .aviso { margin: 0; }
+
+* { box-sizing: border-box; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+    margin: 0;
+    background: #fff;
+    color: var(--texto);
+    font-family: "Open Sans", "Segoe UI", system-ui, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.5;
+}
+
+p { margin: 0 0 2.6mm; }
+strong { font-weight: 700; color: var(--marinho); }
+a { color: var(--azul); text-decoration: none; }
+
+/* ---------- Capa ---------- */
+
+.capa {
+    page: capa;
+    height: 297mm;
+    width: 210mm;
+    background: var(--marinho);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    break-after: page;
+    display: flex;
+    flex-direction: column;
+    padding: 34mm 22mm 22mm;
+}
+
+.capa::after {
+    content: "";
+    position: absolute;
+    right: -60mm;
+    bottom: -60mm;
+    width: 190mm;
+    height: 190mm;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(61, 79, 224, .55), rgba(61, 79, 224, 0) 70%);
+}
+
+.capa .logo { width: 110mm; margin-bottom: 14mm; }
+
+.capa .marca {
+    font-size: 13pt;
+    letter-spacing: .5em;
+    font-weight: 700;
+    color: #B9C2F7;
+    margin-bottom: 4mm;
+}
+
+.capa .titulo {
+    font-size: 40pt;
+    line-height: 1.08;
+    font-weight: 700;
+    margin: 0 0 6mm;
+}
+
+.capa .sub {
+    font-size: 14pt;
+    color: #C9CFEA;
+    max-width: 135mm;
+}
+
+.capa .perfis { display: flex; gap: 3mm; margin-top: 12mm; flex-wrap: wrap; position: relative; z-index: 1; }
+
+.capa .perfis span {
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 99px;
+    padding: 1.6mm 4.5mm;
+    font-size: 10pt;
+}
+
+.capa .rodape {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.5pt;
+    color: #AEB6D9;
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------- Títulos ---------- */
+
+h1, h2, h3 { color: var(--marinho); line-height: 1.2; }
+
+.capitulo {
+    break-before: page;
+    background: var(--marinho);
+    color: #fff;
+    border-radius: 5mm;
+    padding: 9mm 10mm 8mm;
+    margin-bottom: 7mm;
+    position: relative;
+    overflow: hidden;
+}
+
+.capitulo::after {
+    content: "";
+    position: absolute;
+    right: -18mm;
+    top: -18mm;
+    width: 70mm;
+    height: 70mm;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(61, 79, 224, .6), rgba(61, 79, 224, 0) 70%);
+}
+
+.capitulo .num {
+    font-size: 10pt;
+    letter-spacing: .3em;
+    color: #B9C2F7;
+    font-weight: 700;
+}
+
+.capitulo h1 {
+    color: #fff;
+    font-size: 25pt;
+    margin: 1.5mm 0 3mm;
+}
+
+.capitulo p { color: #D4D9F2; max-width: 150mm; margin: 0; font-size: 11pt; position: relative; z-index: 1; }
+
+.capitulo .para-quem { margin-top: 4mm; display: flex; gap: 2mm; flex-wrap: wrap; position: relative; z-index: 1; }
+
+.etiqueta {
+    display: inline-block;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: .04em;
+    border-radius: 99px;
+    padding: .5mm 3mm;
+    background: var(--azul-suave);
+    color: var(--azul);
+    white-space: nowrap;
+}
+
+.capitulo .etiqueta { background: rgba(255, 255, 255, .14); color: #fff; }
+
+h2 {
+    font-size: 15pt;
+    margin: 8mm 0 3mm;
+    padding-bottom: 2mm;
+    border-bottom: 2px solid var(--azul-suave);
+    break-after: avoid;
+}
+
+h2.nova-pagina { break-before: page; margin-top: 0; }
+
+h3 {
+    font-size: 11.5pt;
+    margin: 5mm 0 2mm;
+    break-after: avoid;
+}
+
+/* ---------- Passo a passo com print ---------- */
+
+.passo {
+    display: grid;
+    grid-template-columns: 61mm 1fr;
+    gap: 7mm;
+    align-items: start;
+    margin: 3mm 0 6mm;
+    break-inside: avoid;
+}
+
+.passo.invertido { grid-template-columns: 1fr 61mm; }
+.passo.invertido .tela { order: 2; }
+
+.passo.pequeno { grid-template-columns: 61mm 1fr; }
+
+.passos { list-style: none; padding: 0; margin: 0; counter-reset: passo; }
+
+.passos li {
+    position: relative;
+    padding-left: 9mm;
+    margin-bottom: 3mm;
+}
+
+.passos li::before {
+    content: attr(data-n);
+    position: absolute;
+    left: 0;
+    top: .2mm;
+    width: 6.2mm;
+    height: 6.2mm;
+    border-radius: 50%;
+    background: var(--laranja);
+    color: #fff;
+    font-weight: 700;
+    font-size: 8.5pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.passos li.sem-numero::before {
+    content: "";
+    width: 2.2mm;
+    height: 2.2mm;
+    left: 2mm;
+    top: 2.2mm;
+    background: var(--azul);
+}
+
+/* ---------- Celular e marcações ---------- */
+
+.tela { margin: 0; break-inside: avoid; }
+
+.celular {
+    position: relative;
+    border: 2.2mm solid #11182F;
+    border-radius: 6mm;
+    overflow: hidden;
+    background: #11182F;
+
+}
+
+.celular img { display: block; width: 100%; }
+
+.recorte {
+    position: relative;
+    border-radius: 3mm;
+    overflow: hidden;
+    border: 1px solid var(--borda);
+}
+
+.recorte img { display: block; width: 100%; }
+
+.tela figcaption {
+    font-size: 8.5pt;
+    color: var(--texto-2);
+    text-align: center;
+    margin-top: 2mm;
+    line-height: 1.35;
+}
+
+/* Celular com a coluna de números ao lado (montado pelo marcas.js) */
+.anotada { position: relative; margin: 0 auto; }
+.anotacoes { position: absolute; top: 0; left: 0; overflow: visible; }
+
+.duas-telas, .tres-telas {
+    display: grid;
+    gap: 6mm;
+    margin: 3mm 0 6mm;
+    break-inside: avoid;
+}
+
+.duas-telas { grid-template-columns: repeat(2, 61mm); justify-content: center; gap: 12mm; }
+.tres-telas { grid-template-columns: repeat(3, 1fr); }
+
+/* ---------- Gráficos ---------- */
+
+.grafico {
+    display: grid;
+    grid-template-columns: 78mm 1fr;
+    gap: 7mm;
+    align-items: start;
+    margin: 3mm 0 7mm;
+    break-inside: avoid;
+}
+
+.grafico .como-ler {
+    background: var(--campo);
+    border: 1px solid var(--borda);
+    border-radius: 3mm;
+    padding: 4mm 5mm;
+}
+
+.grafico .como-ler h4 {
+    margin: 0 0 2mm;
+    font-size: 9pt;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--azul);
+}
+
+.grafico .como-ler ul { margin: 0; padding-left: 4.5mm; }
+.grafico .como-ler li { margin-bottom: 1.6mm; }
+
+.pergunta {
+    font-weight: 700;
+    color: var(--marinho);
+    margin-bottom: 2mm;
+}
+
+/* ---------- Caixas de destaque ---------- */
+
+.aviso {
+    border-radius: 3mm;
+    padding: 3.2mm 4.5mm 3.2mm 15mm;
+    margin: 3mm 0 4mm;
+    position: relative;
+    break-inside: avoid;
+    font-size: 10pt;
+}
+
+.aviso::before {
+    position: absolute;
+    left: 4mm;
+    top: 3.4mm;
+    width: 7mm;
+    height: 7mm;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 700;
+    font-size: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aviso p:last-child { margin-bottom: 0; }
+.aviso .rotulo { display: block; font-weight: 700; font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .6mm; }
+
+.aviso.dica { background: var(--azul-suave); }
+.aviso.dica::before { content: "i"; background: var(--azul); font-family: Georgia, serif; font-style: italic; }
+.aviso.dica .rotulo { color: var(--azul); }
+
+.aviso.atencao { background: var(--ambar-suave); }
+.aviso.atencao::before { content: "!"; background: var(--ambar); }
+.aviso.atencao .rotulo { color: var(--ambar); }
+
+.aviso.importante { background: var(--vermelho-suave); }
+.aviso.importante::before { content: "!"; background: var(--vermelho); }
+.aviso.importante .rotulo { color: var(--vermelho); }
+
+.aviso.ok { background: var(--verde-suave); }
+.aviso.ok::before { content: "✓"; background: var(--verde); }
+.aviso.ok .rotulo { color: var(--verde); }
+
+/* ---------- Tabelas ---------- */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 3mm 0 5mm;
+    font-size: 9.5pt;
+    break-inside: auto;
+}
+
+thead th {
+    background: var(--marinho);
+    color: #fff;
+    text-align: left;
+    font-weight: 600;
+    padding: 2.4mm 3mm;
+}
+
+thead th:first-child { border-top-left-radius: 2.5mm; }
+thead th:last-child { border-top-right-radius: 2.5mm; }
+
+td {
+    padding: 2.4mm 3mm;
+    border-bottom: 1px solid var(--borda);
+    vertical-align: top;
+}
+
+tbody tr:nth-child(even) td { background: var(--campo); }
+tr { break-inside: avoid; }
+
+/* ---------- Índice ---------- */
+
+.indice { break-before: page; }
+
+.indice h2 { border: none; font-size: 22pt; margin: 0 0 6mm; }
+
+.indice ol { list-style: none; margin: 0; padding: 0; }
+
+.indice > ol > li { margin-bottom: 3.5mm; break-inside: avoid; }
+
+.indice a { display: flex; align-items: baseline; color: var(--texto); }
+
+.indice a .t { flex: 0 1 auto; }
+
+.indice a::after {
+    content: "";
+    flex: 1 1 auto;
+    border-bottom: 1.2px dotted #B8BDC8;
+    margin: 0 2mm;
+    order: 1;
+}
+
+.indice a .pg { order: 2; font-weight: 600; color: var(--marinho); min-width: 6mm; text-align: right; }
+
+.indice > ol > li > a {
+    font-weight: 700;
+    font-size: 11.5pt;
+    color: var(--marinho);
+    padding: 1.6mm 0;
+    border-top: 2px solid var(--azul-suave);
+}
+
+.indice > ol > li > a .n {
+    display: inline-block;
+    width: 8mm;
+    color: var(--azul);
+}
+
+.indice ol ol { padding-left: 8mm; }
+.indice ol ol a { font-size: 9.8pt; padding: .7mm 0; }
+
+/* ---------- Guia rápido por perfil ---------- */
+
+.perfis-grade {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+    margin: 4mm 0 6mm;
+}
+
+.perfil-cartao {
+    background: var(--cartao);
+    border-radius: 4mm;
+    padding: 4.5mm 5mm;
+    break-inside: avoid;
+}
+
+.perfil-cartao h3 { margin: 0 0 1.5mm; font-size: 12pt; }
+.perfil-cartao p { font-size: 9.5pt; color: var(--texto-2); margin-bottom: 2mm; }
+.perfil-cartao ul { margin: 0; padding-left: 4.5mm; font-size: 9.5pt; }
+.perfil-cartao li { margin-bottom: .8mm; }
+
+.legenda {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm 8mm;
+    margin: 3mm 0 5mm;
+    font-size: 9.5pt;
+}
+
+.legenda div { display: flex; gap: 3mm; align-items: center; }
+
+.amostra-num {
+    flex: none;
+    width: 6mm;
+    height: 6mm;
+    border-radius: 50%;
+    background: var(--laranja);
+    color: #fff;
+    font-weight: 700;
+    font-size: 8.5pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.amostra-caixa {
+    flex: none;
+    width: 12mm;
+    height: 6mm;
+    border: .45mm solid var(--laranja);
+    border-radius: 1.4mm;
+}
+
+/* ---------- Fluxo do apontamento ---------- */
+
+.fluxo {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2.5mm;
+    margin: 4mm 0 6mm;
+    break-inside: avoid;
+}
+
+.fluxo .etapa {
+    background: var(--cartao);
+    border-radius: 3mm;
+    padding: 3.5mm 3mm;
+    font-size: 8.8pt;
+    position: relative;
+}
+
+.fluxo .etapa b { display: block; color: var(--marinho); font-size: 9.5pt; margin: 1mm 0; }
+.fluxo .etapa .quem { font-size: 7.5pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--azul); }
+.fluxo .etapa.motorista .quem { color: var(--laranja); }
+
+.fluxo .etapa:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -2.6mm;
+    top: 50%;
+    border: 1.4mm solid transparent;
+    border-left: 1.6mm solid var(--azul);
+    transform: translate(50%, -50%);
+}
+
+.colunas { columns: 2; column-gap: 8mm; }
+.colunas > * { break-inside: avoid; }
+
+.mini { font-size: 9pt; color: var(--texto-2); }
+
+kbd, .botao {
+    display: inline-block;
+    font: 600 9pt "Open Sans", sans-serif;
+    background: var(--azul);
+    color: #fff;
+    border-radius: 1.6mm;
+    padding: 0 2mm;
+    white-space: nowrap;
+}
+
+.botao.claro { background: var(--azul-suave); color: var(--azul); }
+.botao.vermelho { background: var(--vermelho-suave); color: var(--vermelho); }
+
+.quebra { break-before: page; }
+
+/* Título + texto + primeiro print na mesma página (montado pelo marcas.js) */
+.mantem-junto { break-inside: avoid; }
+.mantem-junto > h2.nova-pagina { break-before: auto; }
+.mantem-junto:has(> h2.nova-pagina) { break-before: page; }
+.mantem-junto:has(> h2.nova-pagina) > h2 { margin-top: 0; }
+
+/* A partir do capítulo 2, cada assunto começa no topo de uma página (marcado pelo marcas.js) */
+.mantem-junto.topo, h2.topo { break-before: page; }
+.mantem-junto.topo > h2, h2.topo { margin-top: 0; }

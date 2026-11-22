@@ -35,7 +35,7 @@ public static class Anexos
 
         var escolha = await Shell.Current.DisplayActionSheetAsync(titulo, "Cancelar", null, opcoes);
 
-        return escolha switch
+        return await GuardarAsync(escolha switch
         {
             tirarFoto => await MediaPicker.Default.CapturePhotoAsync(OpcoesFoto()),
             escolherArquivo => await FilePicker.Default.PickAsync(new PickOptions
@@ -44,7 +44,7 @@ public static class Anexos
                 FileTypes = TiposComprovante,
             }),
             _ => null,
-        };
+        });
     }
 
     /// <summary>
@@ -62,12 +62,62 @@ public static class Anexos
 
         var escolha = await Shell.Current.DisplayActionSheetAsync(titulo, "Cancelar", null, opcoes);
 
-        return escolha switch
+        return await GuardarAsync(escolha switch
         {
             tirarFoto => await MediaPicker.Default.CapturePhotoAsync(OpcoesFoto()),
             escolherGaleria => (await MediaPicker.Default.PickPhotosAsync(OpcoesFoto())).FirstOrDefault(),
             _ => null,
-        };
+        });
+    }
+
+    private static readonly string PastaSelecionados = Path.Combine(FileSystem.AppDataDirectory, "anexos-selecionados");
+
+    /// <summary>
+    /// Copia o arquivo escolhido para a pasta do app. O seletor e a câmera entregam um arquivo na
+    /// pasta de cache, que o Android apaga sozinho quando falta espaço no aparelho: com o formulário
+    /// ainda aberto, a foto sumia antes do envio e o registro falhava.
+    /// </summary>
+    private static async Task<FileResult?> GuardarAsync(FileResult? escolhido)
+    {
+        if (escolhido is null) return null;
+
+        LimparSelecionadosAntigos();
+
+        // Uma subpasta por arquivo mantém o nome original, que aparece no formulário.
+        var pasta = Path.Combine(PastaSelecionados, Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(pasta);
+        var destino = Path.Combine(pasta, Path.GetFileName(escolhido.FileName));
+
+        await using (var origem = await escolhido.OpenReadAsync())
+        await using (var copia = File.Create(destino))
+        {
+            await origem.CopyToAsync(copia);
+        }
+
+        return new FileResult(destino, ObterContentType(escolhido));
+    }
+
+    /// <summary>
+    /// Apaga as cópias de mais de dois dias. Até lá o arquivo já foi enviado ou copiado para a fila
+    /// offline, que guarda a própria cópia.
+    /// </summary>
+    private static void LimparSelecionadosAntigos()
+    {
+        if (!Directory.Exists(PastaSelecionados)) return;
+
+        foreach (var pasta in Directory.GetDirectories(PastaSelecionados))
+        {
+            if (Directory.GetCreationTimeUtc(pasta) > DateTime.UtcNow.AddDays(-2)) continue;
+
+            try
+            {
+                Directory.Delete(pasta, recursive: true);
+            }
+            catch (IOException)
+            {
+                // Arquivo em uso: fica para a próxima limpeza.
+            }
+        }
     }
 
     // Uma foto por vez, reduzida antes do envio: ainda dá para ver os detalhes do problema e o

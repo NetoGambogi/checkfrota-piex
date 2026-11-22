@@ -76,7 +76,9 @@ public partial class MinhasOcorrenciasViewModel : AdminSectionViewModelBase
             catch (Exception ex)
             {
                 // Sem rede e sem nada salvo: ainda mostra as ocorrências feitas no aparelho.
-                ErrorMessage = "Não foi possível carregar suas ocorrências.";
+                ErrorMessage = Connectivity.Current.NetworkAccess != NetworkAccess.Internet
+                    ? "O histórico ainda não foi salvo neste aparelho e aparece quando a internet voltar."
+                    : "Não foi possível carregar suas ocorrências.";
                 System.Diagnostics.Debug.WriteLine(ex);
             }
 

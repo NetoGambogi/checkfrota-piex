@@ -64,9 +64,10 @@ public class MotoristaService
     }
 
     /// <summary>
-    /// Baixa e guarda no aparelho o que os formulários do motorista precisam (veículos),
-    /// para eles funcionarem sem rede mesmo que nunca tenham sido abertos com internet. Roda em
-    /// segundo plano ao abrir o início; falhas são ignoradas, a tela segue com o que já tem.
+    /// Baixa e guarda no aparelho o que as telas do motorista precisam (veículos dos formulários e
+    /// o histórico de viagens, abastecimentos e ocorrências), para elas funcionarem sem rede mesmo
+    /// que nunca tenham sido abertas com internet. Roda em segundo plano ao abrir o início; falhas
+    /// são ignoradas, a tela segue com o que já tem.
     /// </summary>
     public async Task PreCarregarAsync()
     {
@@ -81,6 +82,10 @@ public class MotoristaService
         try
         {
             await GetVeiculosAsync();
+            await GetAbastecimentosAsync();
+            await GetOcorrenciasAsync();
+            await GetViagensAsync("em_andamento");
+            await GetViagensAsync("concluida");
         }
         catch (Exception ex)
         {

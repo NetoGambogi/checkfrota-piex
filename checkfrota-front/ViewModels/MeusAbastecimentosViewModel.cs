@@ -83,7 +83,9 @@ public partial class MeusAbastecimentosViewModel : AdminSectionViewModelBase
             catch (Exception ex)
             {
                 // Sem rede e sem nada salvo: ainda mostra os registros feitos no aparelho.
-                ErrorMessage = "Não foi possível carregar seus abastecimentos.";
+                ErrorMessage = IsOffline
+                    ? "O histórico ainda não foi salvo neste aparelho e aparece quando a internet voltar."
+                    : "Não foi possível carregar seus abastecimentos.";
                 System.Diagnostics.Debug.WriteLine(ex);
             }
 
