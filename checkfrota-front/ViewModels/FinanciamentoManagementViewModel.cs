@@ -12,7 +12,9 @@ public partial class FinanciamentoManagementViewModel : AdminSectionViewModelBas
 
     private bool _isLoadingFinanciamentos;
 
-    // Filtro trocado durante uma carga: recarrega ao terminar, para a lista seguir o filtro atual.
+    // Filtro trocado durante uma carga: recarrega ao terminar, para a lista seguir o filtro atual. Só o
+    // filtro usa isso; o comando de carregar apenas ignora chamadas repetidas, porque o RefreshView o
+    // executa de novo sempre que IsRefreshing (ligado a IsBusy) vira true, o que viraria uma recarga sem fim.
     private bool _recarregarAoTerminar;
 
     [ObservableProperty]
@@ -83,11 +85,7 @@ public partial class FinanciamentoManagementViewModel : AdminSectionViewModelBas
     [RelayCommand]
     private async Task LoadFinanciamentosAsync()
     {
-        if (_isLoadingFinanciamentos)
-        {
-            _recarregarAoTerminar = true;
-            return;
-        }
+        if (_isLoadingFinanciamentos) return;
 
         try
         {
@@ -117,7 +115,16 @@ public partial class FinanciamentoManagementViewModel : AdminSectionViewModelBas
         }
     }
 
-    partial void OnSelectedStatusChanged(string value) => _ = LoadFinanciamentosAsync();
+    partial void OnSelectedStatusChanged(string value)
+    {
+        if (_isLoadingFinanciamentos)
+        {
+            _recarregarAoTerminar = true;
+            return;
+        }
+
+        _ = LoadFinanciamentosAsync();
+    }
 
     [RelayCommand]
     private void SelectStatusTodos() => SelectedStatus = "todos";

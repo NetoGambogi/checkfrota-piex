@@ -16,6 +16,13 @@ namespace checkfrota_front
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
                     fonts.AddFont("fa-solid-900.ttf", "FontAwesomeSolid");
+                })
+                .ConfigureMauiHandlers(handlers =>
+                {
+#if ANDROID
+                    // Botões OK/Cancelar do seletor de data legíveis no tema escuro.
+                    handlers.AddHandler<DatePicker, checkfrota_front.Platforms.Android.Handlers.DatePickerComBotoesVisiveisHandler>();
+#endif
                 });
 
 #if DEBUG

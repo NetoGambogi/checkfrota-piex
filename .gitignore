@@ -363,3 +363,24 @@ MigrationBackup/
 FodyWeavers.xsd
 # Configuração do Firebase do app Android (contém a chave de API do projeto; peça ao responsável)
 checkfrota-front/Platforms/Android/google-services.json
+
+# Chave de serviço do Firebase da API (dá controle total do projeto Firebase)
+firebase-credentials.json
+
+# Variáveis de ambiente com segredos (o modelo versionado é o .env.example)
+.env
+.env.*
+!.env.example
+
+# Assinatura e pacotes gerados do Android (keystore nunca vai pro git)
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# Configurações locais do Claude Code / editores / SO
+.claude/settings.local.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
