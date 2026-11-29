@@ -1,4 +1,4 @@
-/* Manual do Usuário CheckFrota — mesmas cores e fonte do app (Resources/Styles/LightTheme.xaml). */
+/* Manuais do CheckFrota (um por perfil) — mesmas cores e fonte do app (Resources/Styles/LightTheme.xaml). */
 
 :root {
     --marinho: #0A1330;      /* HeaderBg */
@@ -23,7 +23,7 @@
     margin: 18mm 17mm 20mm 17mm;
 
     @bottom-left {
-        content: "CheckFrota · Manual do Usuário";
+        content: "CheckFrota · Manual do Usuário"; /* cada manual troca o nome no próprio HTML */
         font: 8pt "Open Sans", "Segoe UI", sans-serif;
         color: #6B7280;
     }

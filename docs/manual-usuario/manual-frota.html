@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Gestor de Frota — CheckFrota</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>@page { @bottom-left { content: "CheckFrota · Manual do Gestor de Frota"; } }</style>
+</head>
+<body>
+
+<!-- ======================================================= CAPA -->
+<section class="capa">
+    <img class="logo" src="img/marca-logo.png" alt="">
+    <div class="marca">CHECKFROTA</div>
+    <div class="titulo">Manual do<br>Gestor de Frota</div>
+    <div class="sub">Guia passo a passo para cadastrar veículos e rotas, distribuir viagens, registrar manutenções e abastecimentos, resolver ocorrências e ler os gráficos da frota.</div>
+    <div class="perfis">
+        <span>Gestor de frota</span>
+    </div>
+    <div class="rodape">
+        <span>Aplicativo para Android · versão 1.4</span>
+        <span>Novembro de 2026</span>
+    </div>
+</section>
+
+<!-- ======================================================= COMO USAR ESTE MANUAL -->
+<section>
+    <h2 style="font-size:20pt;border:none;margin-top:0">Como usar este manual</h2>
+    <p>Este manual explica, tela por tela, tudo o que o <strong>gestor de frota</strong> faz no <strong>CheckFrota</strong>. Se for o seu primeiro acesso, leia os Capítulos 1 e 2. Em uma empresa que está começando a usar o app, siga a ordem dos Capítulos 3 e 4: primeiro os cadastros, depois as viagens. O índice, na próxima página, tem o número de cada página, e no PDF cada item do índice é clicável.</p>
+
+    <div class="aviso dica"><span class="rotulo">Por onde começar</span><p>Cadastre os <strong>veículos</strong> (item 3.2) e as <strong>rotas</strong> (item 3.3). Depois crie as <strong>viagens</strong> para os motoristas (item 4.3). A partir daí, abastecimentos, manutenções e ocorrências alimentam sozinhos os gráficos da frota (Capítulo 5).</p></div>
+
+    <h3>Como ler as imagens</h3>
+    <p>As imagens são telas reais do aplicativo. Os dados que aparecem nelas (empresas, placas, valores e nomes) são fictícios. As marcações em laranja mostram onde olhar e onde tocar:</p>
+    <div class="legenda">
+        <div><span class="amostra-num">1</span> Número do passo, sempre ao lado do celular. A explicação com o mesmo número fica junto da imagem.</div>
+        <div><svg viewBox="0 0 30 12" width="40" height="16" style="flex:none"><rect x="14" y="1" width="15" height="10" rx="2" fill="none" stroke="#EB6834" stroke-width="1.2"/><line x1="1" y1="6" x2="14" y2="6" stroke="#EB6834" stroke-width="1"/><circle cx="14" cy="6" r="1.6" fill="#EB6834"/></svg> A linha leva do número até o contorno fino em volta do botão, campo ou aviso. A tela fica livre para leitura.</div>
+        <div><span class="botao">Salvar</span> Nome de um botão, escrito como aparece no aplicativo.</div>
+        <div><span class="amostra-caixa"></span> Contorno sem número: destaca uma área inteira, como uma lista de opções.</div>
+    </div>
+    <p class="mini">As imagens foram tiradas com uma conta de administrador, que tem mais abas embaixo da tela. No seu celular aparecem só as abas <strong>Dashboard</strong> e <strong>Frota</strong>, e o Dashboard abre direto nos gráficos da frota.</p>
+
+    <div class="avisos-exemplo">
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Atalhos e dicas para ganhar tempo.</p></div>
+        <div class="aviso atencao"><span class="rotulo">Atenção</span><p>Cuidados para não errar um registro.</p></div>
+        <div class="aviso importante"><span class="rotulo">Importante</span><p>Ações que não podem ser desfeitas.</p></div>
+    </div>
+</section>
+
+<!-- ======================================================= ÍNDICE -->
+<nav class="indice">
+    <h2>Índice</h2>
+    <ol>
+        <li><a href="#c1"><span class="t"><span class="n">1</span>Introdução</span><span class="pg" data-titulo="1. Introdução"></span></a>
+            <ol>
+                <li><a href="#s1-1"><span class="t">1.1 O que é o CheckFrota</span><span class="pg" data-titulo="1.1 O que é o CheckFrota"></span></a></li>
+                <li><a href="#s1-2"><span class="t">1.2 O que você precisa</span><span class="pg" data-titulo="1.2 O que você precisa"></span></a></li>
+                <li><a href="#s1-3"><span class="t">1.3 Como instalar o aplicativo</span><span class="pg" data-titulo="1.3 Como instalar o aplicativo"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c2"><span class="t"><span class="n">2</span>Primeiros passos</span><span class="pg" data-titulo="2. Primeiros passos"></span></a>
+            <ol>
+                <li><a href="#s2-1"><span class="t">2.1 Entrar no aplicativo</span><span class="pg" data-titulo="2.1 Entrar no aplicativo"></span></a></li>
+                <li><a href="#s2-2"><span class="t">2.2 Primeiro acesso: aguardando aprovação</span><span class="pg" data-titulo="2.2 Primeiro acesso: aguardando aprovação"></span></a></li>
+                <li><a href="#s2-3"><span class="t">2.3 Conhecendo a tela</span><span class="pg" data-titulo="2.3 Conhecendo a tela"></span></a></li>
+                <li><a href="#s2-4"><span class="t">2.4 Notificações</span><span class="pg" data-titulo="2.4 Notificações"></span></a></li>
+                <li><a href="#s2-5"><span class="t">2.5 Perfil e sair da conta</span><span class="pg" data-titulo="2.5 Perfil e sair da conta"></span></a></li>
+                <li><a href="#s2-6"><span class="t">2.6 Comandos que se repetem em todo o app</span><span class="pg" data-titulo="2.6 Comandos que se repetem em todo o app"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c3"><span class="t"><span class="n">3</span>Cadastro de frota</span><span class="pg" data-titulo="3. Cadastro de frota"></span></a>
+            <ol>
+                <li><a href="#s3-1"><span class="t">3.1 A tela Frota</span><span class="pg" data-titulo="3.1 A tela Frota"></span></a></li>
+                <li><a href="#s3-2"><span class="t">3.2 Veículos</span><span class="pg" data-titulo="3.2 Veículos"></span></a></li>
+                <li><a href="#s3-3"><span class="t">3.3 Rotas</span><span class="pg" data-titulo="3.3 Rotas"></span></a></li>
+                <li><a href="#s3-4"><span class="t">3.4 Manutenções</span><span class="pg" data-titulo="3.4 Manutenções"></span></a></li>
+                <li><a href="#s3-5"><span class="t">3.5 Abastecimentos da frota</span><span class="pg" data-titulo="3.5 Abastecimentos da frota"></span></a></li>
+                <li><a href="#s3-6"><span class="t">3.6 Ocorrências relatadas pelos motoristas</span><span class="pg" data-titulo="3.6 Ocorrências relatadas pelos motoristas"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c4"><span class="t"><span class="n">4</span>Viagens</span><span class="pg" data-titulo="4. Viagens"></span></a>
+            <ol>
+                <li><a href="#s4-1"><span class="t">4.1 Como funciona uma viagem</span><span class="pg" data-titulo="4.1 Como funciona uma viagem"></span></a></li>
+                <li><a href="#s4-2"><span class="t">4.2 Lista de viagens</span><span class="pg" data-titulo="4.2 Lista de viagens"></span></a></li>
+                <li><a href="#s4-3"><span class="t">4.3 Criar e atribuir uma viagem</span><span class="pg" data-titulo="4.3 Criar e atribuir uma viagem"></span></a></li>
+                <li><a href="#s4-4"><span class="t">4.4 O que o motorista registra</span><span class="pg" data-titulo="4.4 O que o motorista registra"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c5"><span class="t"><span class="n">5</span>Leitura dos gráficos da frota</span><span class="pg" data-titulo="5. Leitura dos gráficos da frota"></span></a>
+            <ol>
+                <li><a href="#s5-1"><span class="t">5.1 Abrir o Dashboard e escolher o período</span><span class="pg" data-titulo="5.1 Abrir o Dashboard e escolher o período"></span></a></li>
+                <li><a href="#s5-2"><span class="t">5.2 Dashboard da frota</span><span class="pg" data-titulo="5.2 Dashboard da frota"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c6"><span class="t"><span class="n">6</span>Solução de problemas</span><span class="pg" data-titulo="6. Solução de problemas"></span></a>
+            <ol>
+                <li><a href="#s6-1"><span class="t">6.1 Registros dos motoristas feitos sem internet</span><span class="pg" data-titulo="6.1 Registros dos motoristas feitos sem internet"></span></a></li>
+                <li><a href="#s6-2"><span class="t">6.2 Falha de permissão: câmera e notificações</span><span class="pg" data-titulo="6.2 Falha de permissão: câmera e notificações"></span></a></li>
+                <li><a href="#s6-3"><span class="t">6.3 Sessão expirada</span><span class="pg" data-titulo="6.3 Sessão expirada"></span></a></li>
+                <li><a href="#s6-4"><span class="t">6.4 Mensagens comuns e o que fazer</span><span class="pg" data-titulo="6.4 Mensagens comuns e o que fazer"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c7"><span class="t"><span class="n">7</span>Consulta rápida</span><span class="pg" data-titulo="7. Consulta rápida"></span></a>
+            <ol>
+                <li><a href="#s7-1"><span class="t">7.1 Onde encontro?</span><span class="pg" data-titulo="7.1 Onde encontro?"></span></a></li>
+                <li><a href="#s7-2"><span class="t">7.2 Glossário</span><span class="pg" data-titulo="7.2 Glossário"></span></a></li>
+            </ol>
+        </li>
+    </ol>
+</nav>
+
+<!-- ======================================================= 1. INTRODUÇÃO -->
+<header class="capitulo" id="c1">
+    <div class="num">CAPÍTULO 1</div>
+    <h1>1. Introdução</h1>
+    <p>O que o aplicativo faz pela gestão da frota e o que é preciso para começar.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s1-1">1.1 O que é o CheckFrota</h2>
+<p>O <strong>CheckFrota</strong> é um aplicativo para celular que reúne o controle da frota e do dinheiro de uma transportadora. Como <strong>gestor de frota</strong>, você cuida da parte da operação:</p>
+<ul>
+    <li><strong>Cadastros:</strong> veículos e rotas.</li>
+    <li><strong>Viagens:</strong> cria a viagem, escolhe o motorista, o caminhão e a rota, e informa o frete.</li>
+    <li><strong>Custos da frota:</strong> manutenções e abastecimentos, com o consumo (km/l) e o custo por km de cada caminhão.</li>
+    <li><strong>Ocorrências:</strong> acompanha e resolve os problemas que os motoristas relatam na estrada.</li>
+    <li><strong>Gráficos da frota:</strong> consumo, custo por km, rotas mais lucrativas e caminhões que mais vão para a oficina.</li>
+</ul>
+<p>Tudo o que é registrado em um lugar aparece nos outros. Uma manutenção lançada por você, por exemplo, vira uma conta a pagar para o financeiro e entra no custo por km do caminhão, sem ninguém precisar digitar de novo.</p>
+<p>No aplicativo, você tem duas abas embaixo da tela: <strong>Dashboard</strong> (os gráficos da frota) e <strong>Frota</strong> (cadastros e operação). Contas a pagar, saldo e gráficos financeiros ficam com o perfil Financeiro.</p>
+
+<h2 id="s1-2">1.2 O que você precisa</h2>
+<ul>
+    <li>Um celular <strong>Android 6.0 ou mais novo</strong>, com a Play Store (Google Play Services).</li>
+    <li>Uma <strong>conta Google</strong> (Gmail) para entrar. O aplicativo não usa senha própria.</li>
+    <li><strong>Internet</strong>: as telas de gestão precisam de conexão para carregar e gravar.</li>
+</ul>
+
+<h2 id="s1-3">1.3 Como instalar o aplicativo</h2>
+<p>O CheckFrota é instalado a partir de um arquivo enviado pela empresa (com o nome terminado em <strong>.apk</strong>), e não pela Play Store.</p>
+<ol class="passos">
+    <li data-n="1">Receba o arquivo <strong>.apk</strong> no celular (por WhatsApp, e-mail ou Google Drive) e toque nele para abrir.</li>
+    <li data-n="2">Na primeira vez, o Android pede para permitir <strong>“Instalar apps desconhecidos”</strong> para o aplicativo que abriu o arquivo (WhatsApp, Arquivos ou Chrome). Toque em <span class="botao claro">Configurações</span>, ative a opção e volte.</li>
+    <li data-n="3">Toque em <span class="botao">Instalar</span>. Se o Play Protect mostrar um aviso de “app desconhecido”, toque em <strong>Mais detalhes</strong> e depois em <strong>Instalar mesmo assim</strong>.</li>
+    <li data-n="4">Pronto: o ícone do <strong>CheckFrota</strong> aparece junto com os outros aplicativos.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica</span><p>Para atualizar, basta instalar o arquivo da versão nova por cima. Seus dados ficam guardados no servidor e não se perdem. A versão instalada aparece na tela de Perfil (item 2.5).</p></div>
+
+<!-- ======================================================= 2. PRIMEIROS PASSOS -->
+<header class="capitulo" id="c2">
+    <div class="num">CAPÍTULO 2</div>
+    <h1>2. Primeiros passos</h1>
+    <p>Como entrar, o que fazer no primeiro acesso e como se localizar em qualquer tela do aplicativo.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s2-1">2.1 Entrar no aplicativo</h2>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@84,723,996,870@b"><img src="img/01-login.jpg" alt="Tela de login"></div><figcaption>Tela de entrada</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="2@60,1920,1020,2100 | 3@839,2160,1000,2240@e"><img src="img/02-login-conta.jpg" alt="Escolha da conta Google"></div><figcaption>Escolha da conta Google</figcaption></figure>
+</div>
+<ol class="passos">
+    <li data-n="1">Abra o CheckFrota e toque em <span class="botao">Entrar com o Google</span>.</li>
+    <li data-n="2">O Android mostra as contas Google do celular. Confira se é a conta certa (a que o administrador vai aprovar).</li>
+    <li data-n="3">Toque em <span class="botao">Continuar</span>. Em poucos segundos abre o Dashboard da frota.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica</span><p>Você só precisa entrar uma vez. O aplicativo mantém você conectado enquanto for usado pelo menos uma vez a cada <strong>7 dias</strong>. Depois disso, ele pede para entrar de novo (item 6.3).</p></div>
+
+<h2 id="s2-2">2.2 Primeiro acesso: aguardando aprovação</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@130,1100,950,1250 | 2@84,1514,996,1646"><img src="img/03-pendente.jpg" alt="Aguardando aprovação"></div></figure>
+    <div>
+        <p>Na primeira vez que você entra, a conta fica <strong>pendente</strong> até o administrador liberar o acesso com o perfil <strong>frota</strong>.</p>
+        <ol class="passos">
+            <li data-n="1">A tela mostra quando o acesso foi solicitado e o status <strong>PENDENTE</strong>.</li>
+            <li data-n="2">Toque em <span class="botao">VOLTAR PARA LOGIN</span> e aguarde. Você recebe o aviso <strong>“Acesso liberado”</strong> quando o administrador aprovar. Depois, entre de novo com a mesma conta Google.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Motoristas novos</span><p>Os motoristas passam pelo mesmo processo. Peça que eles entrem no app uma vez e avise o administrador para aprovar como <strong>motorista</strong>. Só depois disso eles aparecem na lista de motoristas da viagem (item 4.3).</p></div>
+    </div>
+</div>
+
+<h2 id="s2-3">2.3 Conhecendo a tela</h2>
+<p>Todas as telas seguem o mesmo desenho. Depois de aprender uma, você sabe se localizar em todas.</p>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@30,150,560,290 | 2@805,165,905,275 | 3@935,160,1045,280 | 4@0,2190,1080,2337"><img src="img/40-frota-inicio.jpg" alt="Estrutura da tela"></div></figure>
+    <div>
+        <ol class="passos">
+            <li data-n="1"><strong>Título:</strong> mostra em que tela você está. Nas telas internas aparece uma seta <strong>←</strong> à esquerda para voltar.</li>
+            <li data-n="2"><strong>Sino:</strong> abre as notificações. O número vermelho mostra quantas ainda não foram lidas (item 2.4).</li>
+            <li data-n="3"><strong>Seu perfil:</strong> a bolinha com a sua inicial abre a tela de perfil, onde você vê a versão do app e pode sair da conta (item 2.5).</li>
+            <li data-n="4"><strong>Abas:</strong> no seu perfil aparecem <strong>Dashboard</strong> e <strong>Frota</strong>. A aba atual fica escura. (A imagem é de um administrador, que tem também Financeiro e Usuários.)</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Para atualizar qualquer lista, <strong>puxe a tela para baixo</strong> com o dedo e solte.</p></div>
+    </div>
+</div>
+
+<h2 id="s2-4">2.4 Notificações</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,530,1028,830 | 2@630,350,1035,415"><img src="img/04-notificacoes.jpg" alt="Notificações"></div></figure>
+    <div>
+        <p>O aplicativo avisa quando algo importante acontece. Os avisos aparecem no sino e também chegam como notificação no celular, mesmo com o app fechado.</p>
+        <ol class="passos">
+            <li data-n="1">Cada aviso mostra o que aconteceu e quando. Toque nele para abrir a tela relacionada (a viagem, o abastecimento, a ocorrência).</li>
+            <li data-n="2"><span class="botao claro">Marcar todas como lidas</span> zera o número vermelho do sino.</li>
+        </ol>
+        <p class="mini">Avisos que o gestor de frota recebe: <strong>viagem iniciada</strong> e <strong>viagem concluída</strong> (inclusive quando o motorista conclui pelo app), <strong>abastecimento registrado</strong> por um motorista, <strong>problema relatado</strong> na estrada e <strong>despesa paga</strong>, quando o financeiro dá baixa em uma manutenção ou abastecimento que você lançou.</p>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Você não recebe aviso das ações que você mesmo fez.</p></div>
+    </div>
+</div>
+
+<h2 id="s2-5">2.5 Perfil e sair da conta</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@330,600,750,800 | 2@63,923,1017,1049@b | 3@420,2215,660,2290"><img src="img/05-perfil.jpg" alt="Perfil"></div></figure>
+    <div>
+        <p>Toque na bolinha com a sua inicial, no canto superior direito.</p>
+        <ol class="passos">
+            <li data-n="1">Seu nome e o seu perfil de acesso.</li>
+            <li data-n="2"><span class="botao vermelho">Sair</span> desconecta a sua conta deste celular. Use isso se o aparelho for passar para outra pessoa.</li>
+            <li data-n="3">Versão do aplicativo instalada. Informe esse número ao pedir ajuda.</li>
+        </ol>
+    </div>
+</div>
+
+<h2 id="s2-6" class="nova-pagina">2.6 Comandos que se repetem em todo o app</h2>
+<p>Estes elementos aparecem em várias telas e funcionam sempre do mesmo jeito.</p>
+
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,450,1028,580 | 2@880,1950,1030,2170@e | 3@53,735,1028,890"><img src="img/41-veiculos-lista.jpg" alt="Lista com busca e botão +"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Listas</h3>
+        <ol class="passos">
+            <li data-n="1"><strong>Busca:</strong> digite parte do que procura (uma placa, um nome, uma cidade) e a lista filtra na hora.</li>
+            <li data-n="2"><strong>Botão +</strong> (redondo, azul, no canto de baixo): cria um registro novo.</li>
+            <li data-n="3"><strong>Toque em um item</strong> para abrir, conferir, alterar ou excluir.</li>
+        </ol>
+        <h3>Formulários</h3>
+        <ul class="passos">
+            <li class="sem-numero">Campos que abrem uma lista de opções (veículo, rota, categoria…) são escolhidos com um toque. Algumas listas têm busca no topo.</li>
+            <li class="sem-numero">Os botões azuis largos no fim do formulário (<span class="botao">Salvar</span>) gravam o registro. Os vermelhos (<span class="botao vermelho">Excluir…</span>) pedem confirmação antes de apagar.</li>
+            <li class="sem-numero">Se faltar alguma informação, aparece uma mensagem em <span style="color:var(--vermelho)">vermelho</span> no topo do formulário dizendo o que corrigir.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,600,1028,650 | 2@53,673,1028,789 | 3@53,816,1028,980"><img src="img/53-filtro-periodo.jpg" alt="Filtro de período"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Filtro de período</h3>
+        <p>Listas com muitos registros (viagens, manutenções, abastecimentos) mostram só um período de cada vez, para carregar rápido.</p>
+        <ol class="passos">
+            <li data-n="1">A faixa mostra o período atual. Toque nela para abrir ou fechar as opções.</li>
+            <li data-n="2">Atalhos: <strong>Este mês</strong>, <strong>3 meses</strong> ou <strong>12 meses</strong>.</li>
+            <li data-n="3">Ou escolha as datas exatas em <strong>De</strong> e <strong>Até</strong>.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Não encontrou um registro antigo? Aumente o período antes de procurar na busca.</p></div>
+    </div>
+</div>
+
+<!-- ======================================================= 3. CADASTRO DE FROTA -->
+<header class="capitulo" id="c3">
+    <div class="num">CAPÍTULO 3</div>
+    <h1>3. Cadastro de frota</h1>
+    <p>Veículos, rotas, manutenções, abastecimentos e ocorrências: tudo o que alimenta os custos e os gráficos da frota.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s3-1">3.1 A tela Frota</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@40,340,1040,1470 | 2@40,1530,1040,2185"><img src="img/40-frota-inicio.jpg" alt="Tela Frota"></div></figure>
+    <div>
+        <p>Toque na aba <strong>Frota</strong>, embaixo. A tela é dividida em dois grupos:</p>
+        <ol class="passos">
+            <li data-n="1"><strong>Operação</strong>, o dia a dia:
+                <br><strong>Ocorrências</strong>: problemas relatados pelos motoristas. O número vermelho mostra quantas estão abertas.
+                <br><strong>Viagens</strong>: fretes realizados e receita do frete.
+                <br><strong>Abastecimentos</strong>: combustível, média de km/l e custo por km.
+                <br><strong>Manutenções</strong>: preventivas e corretivas.</li>
+            <li data-n="2"><strong>Cadastros</strong>, o que muda pouco: <strong>Veículos</strong> e <strong>Rotas</strong>.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Por onde começar</span><p>Em uma empresa nova, cadastre primeiro os <strong>veículos</strong> e as <strong>rotas</strong>. Eles são escolhidos depois nas viagens, nos abastecimentos e nas manutenções.</p></div>
+    </div>
+</div>
+
+<h2 id="s3-2">3.2 Veículos</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,735,1028,890 | 2@880,1950,1030,2170@e"><img src="img/41-veiculos-lista.jpg" alt="Lista de veículos"></div><figcaption>Frota → Veículos</figcaption></figure>
+    <div>
+        <p>Em <strong>Frota → Veículos</strong> fica a lista de todos os veículos, com placa, modelo, ano, tipo, quilometragem atual e quanto já foi gasto em manutenção.</p>
+        <ol class="passos">
+            <li data-n="1">Toque em um veículo para ver ou alterar os dados.</li>
+            <li data-n="2">Toque em <strong>+</strong> para cadastrar um veículo novo.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>A quilometragem é atualizada sozinha a cada abastecimento, manutenção ou viagem concluída. Você só a digita no cadastro.</p></div>
+    </div>
+</div>
+<div class="passo invertido">
+    <figure class="tela"><div class="celular" data-marcas="1@60,440,1020,640 | 2@60,675,1020,1105 | 3@60,1140,1020,1570 | 4@53,1643,1028,1775 | 5@53,1822,1028,1954"><img src="img/42-veiculo-editar-1.jpg" alt="Cadastro de veículo"></div><figcaption>Cadastro do veículo</figcaption></figure>
+    <div>
+        <h3 style="margin-top:0">Preencher o cadastro</h3>
+        <ol class="passos">
+            <li data-n="1"><strong>Placa</strong> (ex.: ABC1D23) e <strong>Tipo</strong>: Caminhão, Carreta, Utilitário, Carro, Moto ou Outro.</li>
+            <li data-n="2"><strong>Marca</strong>, <strong>Modelo</strong>, <strong>Ano</strong> e <strong>Km atual</strong>, o que o hodômetro marca hoje.</li>
+            <li data-n="3"><strong>Renavam</strong> e <strong>Observações</strong> são opcionais (ex.: “motorista fixo: Carlos”).</li>
+            <li data-n="4">Toque em <span class="botao">Salvar</span>.</li>
+            <li data-n="5"><span class="botao vermelho">Excluir veículo</span> aparece só ao abrir um veículo já cadastrado.</li>
+        </ol>
+        <div class="aviso importante"><span class="rotulo">Importante</span><p>Excluir um veículo tira ele das listas de escolha. Use só para veículos cadastrados por engano ou que saíram da empresa.</p></div>
+    </div>
+</div>
+
+<h2 id="s3-3">3.3 Rotas</h2>
+<p>A rota é o trajeto que se repete: origem, destino e distância. Ela é escolhida ao criar a viagem e serve para calcular o lucro de cada trajeto.</p>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@53,735,1028,890 | 2@880,1950,1030,2170@e"><img src="img/43-rotas-lista.jpg" alt="Lista de rotas"></div><figcaption>Frota → Rotas</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@60,440,1020,870 | 4@60,905,1020,1105 | 5@60,1140,1020,1570 | 6@53,1643,1028,1775"><img src="img/44-rota-editar.jpg" alt="Cadastro de rota"></div><figcaption>Cadastro da rota</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Lista com o nome, o trajeto e a distância de cada rota.</li>
+    <li data-n="2">Toque em <strong>+</strong> para criar uma rota.</li>
+    <li data-n="3"><strong>Origem</strong> e <strong>Destino</strong>, com cidade e estado (ex.: Curitiba/PR).</li>
+    <li data-n="4"><strong>Distância aproximada</strong> em km (até 7.000 km).</li>
+    <li data-n="5"><strong>Nome</strong> (se ficar vazio, o app usa “Origem x Destino”) e <strong>Observações</strong>, como pedágios ou trecho preferido.</li>
+    <li data-n="6">Toque em <span class="botao">Salvar</span>.</li>
+</ol>
+
+<h2 id="s3-4">3.4 Manutenções</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,600,1028,650 | 2@53,800,1028,1010 | 3@880,1950,1030,2170@e"><img src="img/47-manutencoes-lista.jpg" alt="Lista de manutenções"></div><figcaption>Frota → Manutenções</figcaption></figure>
+    <div>
+        <p>Registre aqui toda revisão, troca de peça ou conserto. O valor <strong>vira uma conta no financeiro sozinho</strong> e entra no custo por km do caminhão.</p>
+        <ol class="passos">
+            <li data-n="1">Período mostrado (veja o filtro de período no item 2.6).</li>
+            <li data-n="2">Cada manutenção mostra o serviço, a placa, o tipo (preventiva ou corretiva), a data, o km e o valor.</li>
+            <li data-n="3">Toque em <strong>+</strong> para registrar uma nova.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Preventiva ou corretiva?</span><p><strong>Preventiva</strong> é a planejada, como revisão ou troca de óleo. <strong>Corretiva</strong> é o conserto de algo que quebrou. Separar as duas mostra nos gráficos quais caminhões quebram mais.</p></div>
+    </div>
+</div>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@60,578,1020,780 | 2@53,815,1028,1010 | 3@60,1045,1020,1240 | 4@53,1275,1028,1470 | 5@60,1510,1020,1705 | 6@60,1860,1020,2060"><img src="img/48-manutencao-nova-1.jpg" alt="Nova manutenção"></div><figcaption>Nova manutenção</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="7@60,1340,1020,1525 | 8@53,1600,1028,1668 | 9@53,1740,1028,2015 | 10@53,2121,1028,2253"><img src="img/48-manutencao-paga.jpg" alt="Manutenção já paga"></div><figcaption>Parte do financeiro</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1"><strong>Veículo</strong> que recebeu o serviço.</li>
+    <li data-n="2"><strong>Tipo</strong>: Preventiva ou Corretiva.</li>
+    <li data-n="3"><strong>Serviço realizado</strong> (ex.: troca da embreagem).</li>
+    <li data-n="4"><strong>Data</strong> e <strong>Km no hodômetro</strong> (opcional).</li>
+    <li data-n="5"><strong>Oficina / fornecedor</strong> (opcional).</li>
+    <li data-n="6"><strong>Valor</strong> e <strong>Categoria da despesa</strong> (já vem como “Manutenção”).</li>
+    <li data-n="7"><strong>Forma de pagamento</strong> (Pix, boleto, cartão…).</li>
+    <li data-n="8"><strong>Já foi paga</strong>: ligue se a conta já foi paga. Se ficar desligado, informe o <strong>vencimento</strong> e a despesa fica pendente para o financeiro pagar.</li>
+    <li data-n="9">Se já foi paga, o <strong>comprovante é obrigatório</strong>: tire uma foto da nota ou escolha um PDF (até 10 MB).</li>
+    <li data-n="10">Toque em <span class="botao">Salvar manutenção</span>. O financeiro é avisado.</li>
+</ol>
+<div class="aviso atencao"><span class="rotulo">Corrija aqui, não no financeiro</span><p>Se o valor, a data ou o veículo estiverem errados, corrija <strong>na própria manutenção</strong>. Assim a conta no financeiro acompanha a correção.</p></div>
+
+<h2 id="s3-5">3.5 Abastecimentos da frota</h2>
+<p>Esta tela junta os abastecimentos de todos os veículos, registrados por você ou pelos motoristas, e calcula o consumo.</p>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@60,440,1020,660 | 2@53,780,1028,1290 | 3@53,1380,1028,1760"><img src="img/49-abastecimentos-1.jpg" alt="Resumo de abastecimentos"></div><figcaption>Resumo do período</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="4@53,700,1028,910"><img src="img/49-abastecimentos-2.jpg" alt="Lista de abastecimentos"></div><figcaption>Lista de abastecimentos</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Escolha <strong>um veículo</strong> ou <strong>todos</strong>, e o período.</li>
+    <li data-n="2"><strong>Média de consumo</strong> (km/l), <strong>preço médio do litro</strong>, <strong>custo por km</strong> e <strong>valor médio por abastecimento</strong>.</li>
+    <li data-n="3"><strong>Média por veículo</strong>: compare o consumo e o custo de cada caminhão.</li>
+    <li data-n="4">Cada abastecimento mostra placa, data, litros, preço por litro, km e quantos km o caminhão rodou desde o anterior. “Parcial” indica que o tanque não foi completado.</li>
+</ol>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,350,1028,455 | 2@53,1120,1028,1380 | 3@53,1680,1028,1960"><img src="img/50-abastecimento-editar-1.jpg" alt="Abastecimento"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Abrir ou lançar um abastecimento</h3>
+        <ol class="passos">
+            <li data-n="1">O aviso no topo mostra a situação no financeiro: <strong>pendente</strong> (o financeiro ainda vai pagar) ou <strong>paga</strong>. Se foi o motorista que registrou, aparece o botão <span class="botao claro">Ver comprovante do motorista</span>.</li>
+            <li data-n="2"><strong>Litros</strong> e <strong>Valor total</strong>: o app calcula e mostra o <strong>preço por litro</strong> para você conferir.</li>
+            <li data-n="3"><strong>Completou o tanque</strong>: deixe ligado quando o tanque foi completado.</li>
+        </ol>
+        <div class="aviso atencao"><span class="rotulo">Por que o “tanque cheio” importa</span><p>A média de km/l só é calculada <strong>entre dois abastecimentos com tanque cheio</strong>. Os parciais entram na soma de litros do intervalo. Marcar errado deixa a média do caminhão errada.</p></div>
+        <div class="aviso atencao"><span class="rotulo">Valores conferidos pelo app</span><p>O km não pode ser menor que o do abastecimento anterior nem passar mais de 2.000 km do km atual do veículo. O preço por litro precisa ficar entre R$ 3,00 e R$ 15,00. Fora disso, o app avisa para você conferir o que digitou.</p></div>
+    </div>
+</div>
+<div class="aviso dica"><span class="rotulo">Confira os abastecimentos dos motoristas</span><p>Quando um motorista registra um abastecimento, você recebe um aviso. Abra o registro, toque em <strong>Ver comprovante do motorista</strong> e confira litros, valor, km e tanque cheio com a nota. Se algo estiver errado, corrija aqui mesmo: a conta no financeiro acompanha.</p></div>
+
+<h2 id="s3-6">3.6 Ocorrências relatadas pelos motoristas</h2>
+<p>Quando um motorista relata um problema na estrada (item 4.4), você recebe um aviso e a ocorrência aparece aqui até ser resolvida.</p>
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@53,450,1028,566 | 2@53,700,1028,1090"><img src="img/51-ocorrencias-abertas.jpg" alt="Ocorrências abertas"></div><figcaption>Frota → Ocorrências</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@53,340,1028,1110 | 4@60,1260,1020,1560 | 5@53,1592,1028,1724"><img src="img/52-ocorrencia-detalhe-1.jpg" alt="Detalhe da ocorrência"></div><figcaption>Resolver</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="6@53,1481,1028,1613"><img src="img/52-ocorrencia-resolvida.jpg" alt="Ocorrência resolvida"></div><figcaption>Reabrir</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Abas <strong>Abertas</strong> (com a quantidade) e <strong>Resolvidas</strong>.</li>
+    <li data-n="2">Cada ocorrência mostra o tipo, a placa, o motorista, a viagem, a descrição, a <strong>gravidade</strong> (baixa, média ou alta), o km e a hora. Toque para abrir.</li>
+    <li data-n="3">Detalhes: quem relatou, onde (km, data e viagem) e o que aconteceu. Se o motorista mandou foto, toque nela para ampliar.</li>
+    <li data-n="4"><strong>O que foi feito</strong> (opcional): ex.: “guincho acionado, peça trocada na oficina”.</li>
+    <li data-n="5"><span class="botao">Marcar como resolvida</span>: o motorista é avisado.</li>
+    <li data-n="6">Resolveu cedo demais? Abra a ocorrência na aba Resolvidas e toque em <span class="botao claro">Reabrir ocorrência</span>.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Gravidade</span><p><strong>Alta</strong>: veículo parado ou risco à segurança, é preciso agir agora. <strong>Média</strong>: dá para seguir com cuidado, mas precisa de atenção logo. <strong>Baixa</strong>: não impede a viagem e pode ser visto na próxima manutenção.</p></div>
+<div class="aviso dica"><span class="rotulo">Gerou conserto?</span><p>Se a ocorrência terminou em oficina, lance também a <strong>manutenção corretiva</strong> (item 3.4). É ela que leva o custo para o financeiro e para os gráficos.</p></div>
+
+<!-- ======================================================= 4. VIAGENS -->
+<header class="capitulo" id="c4">
+    <div class="num">CAPÍTULO 4</div>
+    <h1>4. Viagens</h1>
+    <p>Como criar a viagem, atribuir ao motorista, lançar o frete e acompanhar o que o motorista registra na estrada.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s4-1">4.1 Como funciona uma viagem</h2>
+<div class="fluxo">
+    <div class="etapa"><span class="quem">Você</span><b>1. Cria a viagem</b>Escolhe motorista, rota, veículo e cliente, e informa o frete.</div>
+    <div class="etapa motorista"><span class="quem">Motorista</span><b>2. Recebe o aviso</b>A viagem aparece na tela Início dele como “em andamento”.</div>
+    <div class="etapa motorista"><span class="quem">Motorista</span><b>3. Registra na estrada</b>Abastecimentos (com a nota) e problemas (com foto).</div>
+    <div class="etapa motorista"><span class="quem">Motorista</span><b>4. Conclui</b>Informa a data e o km de chegada.</div>
+    <div class="etapa"><span class="quem">Você e o financeiro</span><b>5. Acompanham</b>Receita do frete, custos e lucro aparecem nos gráficos.</div>
+</div>
+<p>Cada motorista tem <strong>uma viagem em andamento por vez</strong>. Na lista de escolha, quem já está em viagem aparece marcado, para você não atribuir duas viagens à mesma pessoa.</p>
+
+<h2 id="s4-2">4.2 Lista de viagens</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,450,1028,580 | 2@53,600,1028,650 | 3@53,790,1028,1060 | 4@880,1950,1030,2170@e"><img src="img/45-viagens-lista.jpg" alt="Lista de viagens"></div><figcaption>Frota → Viagens</figcaption></figure>
+    <div>
+        <ol class="passos">
+            <li data-n="1"><strong>Busca</strong> por rota, placa ou cliente.</li>
+            <li data-n="2"><strong>Período</strong> das viagens mostradas (padrão: últimos 3 meses).</li>
+            <li data-n="3">Cada viagem mostra a rota, a placa, o cliente, o motorista, as datas (ou “em andamento”), os km, o valor do frete e a situação do recebimento: <strong>A receber</strong> ou <strong>Recebido</strong>.</li>
+            <li data-n="4">Toque em <strong>+</strong> para criar uma viagem.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Toque em uma viagem para corrigir qualquer dado, mesmo depois de concluída. Depois que o motorista conclui, só a gestão pode corrigir a viagem.</p></div>
+    </div>
+</div>
+
+<h2 id="s4-3" class="nova-pagina">4.3 Criar e atribuir uma viagem</h2>
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@60,440,1020,700 | 2@60,735,1020,1000 | 3@60,1030,1020,1230 | 4@60,1265,1020,1460 | 5@53,1500,1028,1695"><img src="img/46-viagem-nova-1.jpg" alt="Nova viagem"></div><figcaption>Dados da viagem</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="-@91,838,989,1690 | 6@91,1420,989,1546"><img src="img/46-viagem-motorista.jpg" alt="Escolher motorista"></div><figcaption>Escolha do motorista</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="7@53,840,1028,912 | 8@60,980,1020,1410 | 9@60,1440,1020,1645 | 10@53,1710,1028,2050 | 11@53,2121,1028,2253"><img src="img/46-viagem-nova-2.jpg" alt="Frete"></div><figcaption>Frete e recebimento</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1"><strong>Motorista</strong>: ele recebe a viagem no celular e registra a chegada.</li>
+    <li data-n="2"><strong>Rota</strong>: abaixo aparecem o trajeto e a distância.</li>
+    <li data-n="3"><strong>Veículo</strong> que vai fazer a viagem.</li>
+    <li data-n="4"><strong>Cliente</strong> (opcional): quem contratou o frete.</li>
+    <li data-n="5"><strong>Data de saída</strong> e <strong>Km na saída</strong>. O km vem preenchido com o km atual do veículo.</li>
+    <li data-n="6">Na lista de motoristas, quem já está em outra viagem aparece com “(em viagem · placa)”.</li>
+    <li data-n="7"><strong>Lançar receita do frete no financeiro</strong>: ligue para o frete virar uma conta a receber.</li>
+    <li data-n="8"><strong>Valor do frete</strong> e <strong>Categoria da receita</strong> (normalmente “Fretes”).</li>
+    <li data-n="9"><strong>Forma de pagamento</strong> combinada com o cliente.</li>
+    <li data-n="10"><strong>Já foi recebido</strong>: ligue se o cliente já pagou. Se não, informe a <strong>Previsão de recebimento</strong>.</li>
+    <li data-n="11">Toque em <span class="botao">Salvar viagem</span>. O motorista recebe a notificação na hora, e o financeiro é avisado do frete a receber.</li>
+</ol>
+<div class="passo pequeno">
+    <figure class="tela"><div class="celular" data-marcas="1@53,880,1028,960 | 2@60,1030,1020,1230"><img src="img/46-viagem-concluida.jpg" alt="Viagem concluída"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Registrar uma viagem que já aconteceu</h3>
+        <p>Para lançar uma viagem já terminada (por exemplo, de um motorista sem o app), ligue <strong>Viagem concluída</strong> (1) e preencha a <strong>Data de chegada</strong> e o <strong>Km na chegada</strong> (2).</p>
+        <div class="aviso atencao"><span class="rotulo">Atenção</span><p>A data de chegada não pode ser anterior à de saída, e o km de chegada não pode ser menor que o de saída, nem passar mais de 7.000 km dele.</p></div>
+    </div>
+</div>
+
+<h2 id="s4-4">4.4 O que o motorista registra</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@880,360,1015,420 | 2@53,540,1028,1335 | 3@103,953,979,1074 | 4@103,1095,979,1211 | 5@53,1500,1028,1712"><img src="img/70-motorista-inicio-1.jpg" alt="Início do motorista"></div><figcaption>Tela Início do motorista</figcaption></figure>
+    <div>
+        <p>Conhecer a tela do motorista ajuda a orientar a equipe e a entender de onde vêm os registros. O passo a passo completo está no <strong>Manual do Motorista</strong>.</p>
+        <ol class="passos">
+            <li data-n="1"><strong>ON-LINE / OFF-LINE</strong>: o motorista pode registrar tudo sem internet. Os registros chegam quando o sinal volta (item 6.1).</li>
+            <li data-n="2"><strong>Viagem em andamento</strong>: a viagem que você criou, com rota, placa, cliente e saída.</li>
+            <li data-n="3"><span class="botao">Concluir viagem</span>: o motorista informa a data e o km de chegada. Você recebe o aviso <strong>“Viagem concluída”</strong>.</li>
+            <li data-n="4"><strong>Reportar problema na viagem</strong>: vira uma ocorrência para você resolver (item 3.6).</li>
+            <li data-n="5"><strong>Registrar abastecimento</strong>, sempre com a foto da nota. Aparece na sua lista de abastecimentos (item 3.5) e vira uma conta a pagar para o financeiro.</li>
+        </ol>
+        <div class="aviso atencao"><span class="rotulo">Motorista errou o km?</span><p>Depois de concluída, o motorista não consegue mais mudar a viagem. Abra a viagem em <strong>Frota → Viagens</strong> e corrija o km ou a data de chegada.</p></div>
+    </div>
+</div>
+
+<!-- ======================================================= 5. LEITURA DOS GRÁFICOS DA FROTA -->
+<header class="capitulo" id="c5">
+    <div class="num">CAPÍTULO 5</div>
+    <h1>5. Leitura dos gráficos da frota</h1>
+    <p>O que cada número e cada gráfico do Dashboard da frota quer dizer, e que decisões ele ajuda a tomar.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s5-1">5.1 Abrir o Dashboard e escolher o período</h2>
+<p>Toque na aba <strong>Dashboard</strong>, embaixo. No seu perfil, ele abre direto nos gráficos da <strong>frota</strong>.</p>
+<ol class="passos">
+    <li data-n="1">No topo, escolha o período dos gráficos: <strong>3</strong>, <strong>6</strong> ou <strong>12 meses</strong>.</li>
+    <li data-n="2">Logo abaixo, os campos <strong>Caminhão</strong> e <strong>Rota</strong> filtram todos os gráficos (veja o fim do item 5.2).</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica para todos os gráficos</span><p><strong>Toque em um mês</strong> (uma coluna ou um ponto) para ver os valores daquele mês em cima do gráfico. A coluna destacada em cinza é o mês selecionado, que no começo é o mês atual.</p></div>
+<div class="aviso atencao"><span class="rotulo">O mês atual ainda não acabou</span><p>A última coluna normalmente é menor porque o mês está em andamento. Não compare o mês atual com meses fechados sem levar isso em conta.</p></div>
+<div class="aviso atencao"><span class="rotulo">Os gráficos dependem dos registros</span><p>Consumo, custo por km e lucro só ficam certos se os abastecimentos tiverem o km e o “tanque cheio” corretos (item 3.5) e se as manutenções e os fretes forem lançados (itens 3.4 e 4.3).</p></div>
+
+<h2 id="s5-2" class="nova-pagina">5.2 Dashboard da frota</h2>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-resumo.jpg" alt="Resumo da frota"></div></figure>
+    <div>
+        <p class="pergunta">“Quanto a frota está rendendo?”</p>
+        <div class="como-ler"><h4>Como ler</h4><ul>
+            <li><strong>Caminhão</strong> e <strong>Rota</strong> (no topo): filtram todos os gráficos para um caminhão ou uma rota. <strong>Limpar filtros</strong> volta para a frota inteira.</li>
+            <li><strong>Média de consumo</strong>: km/l da frota no período, total de km rodados e custo de combustível por km.</li>
+            <li><strong>Receita de fretes</strong>: o total dos fretes e o número de viagens.</li>
+            <li><strong>Lucro estimado</strong>: fretes menos o custo por km de cada viagem.</li>
+            <li><strong>Combustível</strong> e <strong>Manutenção</strong>: o total gasto com cada um no período.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-ranking.jpg" alt="Ranking de média"></div></figure>
+    <div>
+        <p class="pergunta">“Qual caminhão gasta mais diesel?”</p>
+        <div class="como-ler"><h4>Como ler: Ranking de média (km/l)</h4><ul>
+            <li>Do <strong>mais econômico</strong> (no topo) para o que <strong>mais consome</strong>.</li>
+            <li>Ao lado da média aparecem os km rodados no período.</li>
+            <li>Compare caminhões parecidos. Um utilitário sempre faz mais km/l que um cavalo mecânico.</li>
+            <li>Uma média que cai de repente pode indicar problema mecânico, pneu murcho, rota diferente ou abastecimento registrado errado.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-media-mes.jpg" alt="Média mês a mês"></div></figure>
+    <div>
+        <p class="pergunta">“O consumo está melhorando ou piorando?”</p>
+        <div class="como-ler"><h4>Como ler: Média mês a mês</h4><ul>
+            <li>Cada ponto é a média de km/l de um mês. Linha subindo é bom: o caminhão anda mais com cada litro.</li>
+            <li>Toque no campo acima do gráfico para trocar entre a <strong>frota</strong> e <strong>um caminhão</strong>.</li>
+            <li>Embaixo do valor aparece a diferença para o mês anterior (ex.: −0,07 km/l).</li>
+            <li>A média só aparece a partir de <strong>dois abastecimentos com tanque cheio</strong> (item 3.5).</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-custo-km.jpg" alt="Maior custo por km"></div></figure>
+    <div>
+        <p class="pergunta">“Qual caminhão é mais caro de rodar?”</p>
+        <div class="como-ler"><h4>Como ler: Maior custo por km</h4><ul>
+            <li>Custo por km = <strong>(diesel + manutenção) ÷ km rodados</strong> no período.</li>
+            <li>O primeiro da lista é o <strong>mais caro de rodar</strong>. O texto em destaque explica a conta dele.</li>
+            <li>Um custo alto vindo da manutenção (não do diesel) pode indicar que vale mais trocar o veículo do que continuar consertando.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-rota-lucrativa.jpg" alt="Rota mais lucrativa"></div></figure>
+    <div>
+        <p class="pergunta">“Quais rotas dão mais lucro?”</p>
+        <div class="como-ler"><h4>Como ler: Rota mais lucrativa por mês</h4><ul>
+            <li>Cada coluna é o <strong>lucro da melhor rota</strong> naquele mês. Toque em um mês para ver todas as rotas dele.</li>
+            <li>Lucro estimado = <strong>frete − (km da viagem × custo por km do caminhão)</strong>.</li>
+            <li>Abaixo, a lista ordena as rotas pelo lucro no período, e a frase final mostra a campeã.</li>
+            <li>O consumo e os custos são os dos caminhões que fizeram a rota. O abastecimento não é ligado a uma viagem específica, por isso o lucro é uma <strong>estimativa</strong>.</li>
+        </ul></div>
+        <div class="aviso dica"><span class="rotulo">Use assim</span><p>Rotas no fim da lista são candidatas a reajuste de frete ou a outro caminhão, mais econômico.</p></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-frota-manutencoes.jpg" alt="Manutenções por caminhão"></div></figure>
+    <div>
+        <p class="pergunta">“Qual caminhão vive na oficina?”</p>
+        <div class="como-ler"><h4>Como ler: Manutenções por caminhão</h4><ul>
+            <li>Quantidade de manutenções e valor gasto em cada caminhão, no período.</li>
+            <li>A frase em destaque mostra o caminhão com mais manutenções e quantas foram <strong>corretivas</strong> (quebras).</li>
+            <li>Muitas corretivas no mesmo caminhão indicam que as preventivas não estão sendo feitas no prazo.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="-@109,552,995,640 | 1@91,640,995,800 | 2@109,830,995,960 | 3@109,990,995,1660"><img src="img/11-dash-frota-filtro.jpg" alt="Filtrar por caminhão"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Ver os gráficos de um caminhão só</h3>
+        <ol class="passos">
+            <li data-n="1">Toque em <strong>Caminhão</strong> no topo do Dashboard da frota. Dá para buscar pela placa ou pelo modelo.</li>
+            <li data-n="2"><strong>Todos os caminhões</strong> volta para a frota inteira.</li>
+            <li data-n="3">Escolha um caminhão. Todos os números e gráficos passam a ser só dele. O mesmo vale para o filtro de <strong>Rota</strong>.</li>
+        </ol>
+        <p>Para voltar à frota inteira, toque em <strong>Limpar filtros</strong>.</p>
+    </div>
+</div>
+
+<!-- ======================================================= 6. SOLUÇÃO DE PROBLEMAS -->
+<header class="capitulo" id="c6">
+    <div class="num">CAPÍTULO 6</div>
+    <h1>6. Solução de problemas</h1>
+    <p>Registros que chegam atrasados, permissões do celular, sessão expirada e o que significam as mensagens mais comuns.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s6-1">6.1 Registros dos motoristas feitos sem internet</h2>
+<p>Na estrada, o sinal some. Por isso, o <strong>motorista</strong> pode registrar abastecimentos, problemas e a chegada sem internet. Os registros ficam guardados no celular dele e são <strong>enviados sozinhos</strong> quando a conexão volta.</p>
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@875,360,1015,428@e"><img src="img/80-offline-inicio.jpg" alt="Off-line"></div><figcaption>1. O selo muda para OFF-LINE</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="2@70,1060,1010,1440"><img src="img/80-offline-abastecimento-salvo.jpg" alt="Salvo no aparelho"></div><figcaption>2. Registro salvo no aparelho</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@710,825,970,888@e"><img src="img/81-offline-meus-abastecimentos.jpg" alt="Aguardando envio"></div><figcaption>3. Aguardando envio</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">No celular do motorista, o selo da tela Início muda para <span style="color:var(--vermelho);font-weight:700">OFF-LINE</span>.</li>
+    <li data-n="2">Ao registrar, aparece <strong>“Salvo no aparelho”</strong>.</li>
+    <li data-n="3">Enquanto não for enviado, o registro aparece para ele com o selo <span style="color:var(--ambar);font-weight:700">Aguardando envio</span>. Para você, ele ainda não existe.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">O que isso muda para você</span><p>Um abastecimento ou uma ocorrência pode chegar <strong>horas depois</strong> de acontecer, com a data e o km de quando foi feito. Se o motorista diz que registrou e nada apareceu, peça para ele abrir o app com internet e conferir se algo está “Aguardando envio”.</p></div>
+<div class="aviso importante"><span class="rotulo">Oriente os motoristas</span><p>Com registros “Aguardando envio”, o motorista <strong>não deve sair da conta, desinstalar o app nem limpar os dados</strong>: os registros seriam perdidos. Se o servidor recusar um registro (ex.: km fora da sequência), ele aparece como <strong>Não enviado</strong> e precisa ser lançado de novo.</p></div>
+
+<h2 id="s6-2" class="nova-pagina">6.2 Falha de permissão: câmera e notificações</h2>
+<p>O Android pergunta, na primeira vez, se o CheckFrota pode usar a <strong>câmera</strong> (para fotografar notas de manutenção e abastecimento) e enviar <strong>notificações</strong>. Se a resposta for “Não permitir”, o recurso deixa de funcionar até você liberar.</p>
+
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@133,1164,947,1311@e"><img src="img/90-permissao-camera.jpg" alt="Permissão da câmera"></div><figcaption>Pedido da câmera</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="2@40,345,1040,415"><img src="img/90-permissao-negada.jpg" alt="Câmera negada"></div><figcaption>Câmera negada</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@133,1243,947,1390@e"><img src="img/92-permissao-notificacao.jpg" alt="Permissão de notificações"></div><figcaption>Pedido de notificações</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Câmera: toque em <strong>Durante o uso do app</strong>.</li>
+    <li data-n="2">Se negou, ao tentar tirar foto aparece: <em>“Permita o acesso à câmera para fotografar o comprovante.”</em> Libere como explicado abaixo. Enquanto isso, dá para usar <strong>Escolher arquivo</strong>.</li>
+    <li data-n="3">Notificações (Android 13 ou mais novo): toque em <strong>Permitir</strong> logo depois de entrar.</li>
+</ol>
+
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@63,1180,1038,1345 | 2@63,1420,1038,1625"><img src="img/94-config-permissoes.jpg" alt="Permissões do app"></div><figcaption>Configurações → Apps → CheckFrota → Permissões</figcaption></figure>
+    <div>
+        <h3 style="margin-top:0">Como liberar uma permissão negada</h3>
+        <ol class="passos">
+            <li class="sem-numero">Abra as <strong>Configurações</strong> do Android.</li>
+            <li class="sem-numero">Toque em <strong>Apps</strong> e depois em <strong>CheckFrota</strong>. Outro caminho: segure o dedo no ícone do CheckFrota e toque em <strong>ⓘ Informações do app</strong>.</li>
+            <li class="sem-numero">Toque em <strong>Permissões</strong>. A tela separa o que está <strong>Permitido</strong> do que está <strong>Não permitido</strong>:</li>
+            <li data-n="1"><strong>Câmera</strong>: deve estar em “Permitido”.</li>
+            <li data-n="2"><strong>Notificações</strong>: se estiver em “Não permitido”, toque e ative <strong>Todas as notificações do app CheckFrota</strong>.</li>
+            <li class="sem-numero">Volte ao CheckFrota e tente de novo.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Os nomes podem variar</span><p>Os nomes dos menus mudam um pouco entre marcas de celular (Samsung, Motorola, Xiaomi…), mas o caminho é sempre <strong>Configurações → Apps → CheckFrota → Permissões</strong>.</p></div>
+    </div>
+</div>
+
+<h2 id="s6-3">6.3 Sessão expirada</h2>
+<div class="passo pequeno">
+    <figure class="tela"><div class="celular" data-marcas="1@70,1060,1010,1440"><img src="img/91-sessao-expirada.jpg" alt="Sessão expirada"></div></figure>
+    <div>
+        <p>Por segurança, quem passa <strong>7 dias sem abrir o aplicativo</strong> precisa entrar de novo. Também acontece se o administrador mexer no seu acesso.</p>
+        <ol class="passos">
+            <li data-n="1">Aparece a mensagem <strong>“Sessão expirada”</strong>. Toque em <strong>OK</strong>, depois em <span class="botao">Entrar com o Google</span>, e escolha a mesma conta.</li>
+        </ol>
+    </div>
+</div>
+
+<h2 id="s6-4">6.4 Mensagens comuns e o que fazer</h2>
+<table>
+    <thead><tr><th style="width:38%">O que aparece</th><th>O que fazer</th></tr></thead>
+    <tbody>
+        <tr><td>“Login cancelado.”</td><td>Comum na primeira tentativa depois de instalar. Toque em <strong>Entrar com o Google</strong> de novo.</td></tr>
+        <tr><td>“Não foi possível autenticar. Tente novamente.”</td><td>Confira a internet e tente de novo. Se continuar, a conta Google pode não ter acesso: fale com o administrador.</td></tr>
+        <tr><td>Tela “Aguardando aprovação” sempre</td><td>O administrador ainda não liberou a sua conta (item 2.2).</td></tr>
+        <tr><td>Um motorista não aparece na lista da viagem</td><td>A conta dele ainda não foi aprovada como <strong>motorista</strong>, ou foi inativada. Fale com o administrador.</td></tr>
+        <tr><td>“Não foi possível carregar…” (qualquer lista)</td><td>Sem internet ou servidor fora do ar. <strong>Puxe a tela para baixo</strong> para tentar de novo.</td></tr>
+        <tr><td>“Anexe a foto ou o PDF do comprovante…”</td><td>O comprovante é obrigatório quando a manutenção é lançada como já paga. Anexe a nota ou desligue <strong>Já foi paga</strong> e informe o vencimento.</td></tr>
+        <tr><td>“O comprovante deve ter no máximo 10 MB.” / “…deve ser uma imagem (JPG, PNG) ou um PDF.”</td><td>Tire uma foto nova pelo próprio app (ela já sai no tamanho certo) ou escolha um arquivo JPG, PNG ou PDF menor.</td></tr>
+        <tr><td>“O km deve ser no máximo…” / “…pelo menos…”</td><td>O km digitado está fora do esperado (menor que o anterior, ou muito acima do km atual). Confira o hodômetro e o que você digitou.</td></tr>
+        <tr><td>“O preço por litro ficou em…”</td><td>Litros ou valor provavelmente digitados errados (ex.: vírgula fora do lugar). Confira a nota.</td></tr>
+        <tr><td>A média de km/l não aparece</td><td>Faltam dois abastecimentos com <strong>tanque cheio</strong> no período (item 3.5).</td></tr>
+        <tr><td>Não recebo notificações</td><td>Libere as notificações (item 6.2) e confira se a economia de bateria não está bloqueando o CheckFrota.</td></tr>
+        <tr><td>O app fecha sozinho ao abrir</td><td>Desinstale, instale a versão mais nova (item 1.3) e entre de novo.</td></tr>
+    </tbody>
+</table>
+<div class="aviso dica"><span class="rotulo">Ao pedir ajuda</span><p>Informe a <strong>versão do app</strong> (tela de Perfil), o seu <strong>perfil</strong>, o <strong>que você estava fazendo</strong> e a <strong>mensagem exata</strong> que apareceu. Se puder, mande um print da tela.</p></div>
+
+<!-- ======================================================= 7. CONSULTA RÁPIDA -->
+<header class="capitulo" id="c7">
+    <div class="num">CAPÍTULO 7</div>
+    <h1>7. Consulta rápida</h1>
+    <p>Para achar uma tela em segundos e entender os termos usados no aplicativo.</p>
+    <div class="para-quem"><span class="etiqueta">GESTOR DE FROTA</span></div>
+</header>
+
+<h2 id="s7-1">7.1 Onde encontro?</h2>
+<table>
+    <thead><tr><th style="width:38%">Quero…</th><th style="width:44%">Caminho no aplicativo</th><th>Item</th></tr></thead>
+    <tbody>
+        <tr><td>Cadastrar um caminhão</td><td>Frota → Veículos → +</td><td>3.2</td></tr>
+        <tr><td>Cadastrar uma rota</td><td>Frota → Rotas → +</td><td>3.3</td></tr>
+        <tr><td>Registrar uma manutenção</td><td>Frota → Manutenções → +</td><td>3.4</td></tr>
+        <tr><td>Lançar ou conferir um abastecimento</td><td>Frota → Abastecimentos</td><td>3.5</td></tr>
+        <tr><td>Ver a nota enviada pelo motorista</td><td>Frota → Abastecimentos → abrir → Ver comprovante do motorista</td><td>3.5</td></tr>
+        <tr><td>Resolver um problema relatado</td><td>Frota → Ocorrências → tocar na ocorrência</td><td>3.6</td></tr>
+        <tr><td>Criar uma viagem para um motorista</td><td>Frota → Viagens → +</td><td>4.3</td></tr>
+        <tr><td>Corrigir uma viagem concluída</td><td>Frota → Viagens → tocar na viagem</td><td>4.2</td></tr>
+        <tr><td>Ver o consumo dos caminhões</td><td>Dashboard, ou Frota → Abastecimentos</td><td>5.2 · 3.5</td></tr>
+        <tr><td>Saber qual rota dá mais lucro</td><td>Dashboard → Rota mais lucrativa por mês</td><td>5.2</td></tr>
+        <tr><td>Ver os gráficos de um caminhão só</td><td>Dashboard → Caminhão</td><td>5.2</td></tr>
+        <tr><td>Ver a versão do app ou sair da conta</td><td>Bolinha com a sua inicial → Perfil</td><td>2.5</td></tr>
+    </tbody>
+</table>
+
+<h2 id="s7-2">7.2 Glossário</h2>
+<table>
+    <thead><tr><th style="width:28%">Termo</th><th>O que significa</th></tr></thead>
+    <tbody>
+        <tr><td><strong>Hodômetro</strong></td><td>O marcador de quilômetros do painel do veículo.</td></tr>
+        <tr><td><strong>km/l (média de consumo)</strong></td><td>Quantos quilômetros o veículo anda com 1 litro. Quanto maior, mais econômico.</td></tr>
+        <tr><td><strong>Custo por km</strong></td><td>Quanto custa rodar 1 km: (diesel + manutenção) dividido pelos km rodados.</td></tr>
+        <tr><td><strong>Tanque cheio / Parcial</strong></td><td>Se o tanque foi completado no abastecimento. A média é calculada entre dois tanques cheios.</td></tr>
+        <tr><td><strong>Ocorrência</strong></td><td>Problema relatado durante a viagem: mecânico, elétrico, pneu, acidente, carga ou outro.</td></tr>
+        <tr><td><strong>Preventiva / Corretiva</strong></td><td>Manutenção planejada (revisão) / conserto de algo que quebrou.</td></tr>
+        <tr><td><strong>Frete</strong></td><td>O valor cobrado do cliente pela viagem.</td></tr>
+        <tr><td><strong>Lucro estimado</strong></td><td>Frete menos o custo estimado da viagem (km × custo por km do caminhão).</td></tr>
+        <tr><td><strong>Pendente / Pago</strong></td><td>Conta ainda em aberto / conta já quitada pelo financeiro.</td></tr>
+        <tr><td><strong>Comprovante</strong></td><td>Foto ou PDF da nota fiscal ou do recibo.</td></tr>
+        <tr><td><strong>Modo offline</strong></td><td>Uso sem internet pelo motorista. Os registros ficam no celular dele e são enviados depois.</td></tr>
+        <tr><td><strong>Sessão</strong></td><td>O tempo em que você fica conectado sem precisar entrar de novo (7 dias sem uso).</td></tr>
+    </tbody>
+</table>
+
+<script src="marcas.js"></script>
+</body>
+</html>

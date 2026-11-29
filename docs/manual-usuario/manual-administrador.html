@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual do Usuário — CheckFrota</title>
+<title>Manual do Administrador — CheckFrota</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
+<style>@page { @bottom-left { content: "CheckFrota · Manual do Administrador"; } }</style>
 </head>
 <body>
 
@@ -15,10 +16,10 @@
 <section class="capa">
     <img class="logo" src="img/marca-logo.png" alt="">
     <div class="marca">CHECKFROTA</div>
-    <div class="titulo">Manual do<br>Usuário</div>
-    <div class="sub">Guia passo a passo do aplicativo de gestão de frotas e logística: cadastros, viagens, financeiro, gráficos e o que fazer quando algo não sai como esperado.</div>
+    <div class="titulo">Manual do<br>Administrador</div>
+    <div class="sub">Guia completo do aplicativo de gestão de frotas e logística: cadastros, viagens, financeiro, gráficos, usuários e o que fazer quando algo não sai como esperado.</div>
     <div class="perfis">
-        <span>Administrador</span><span>Gestor de frota</span><span>Financeiro</span><span>Motorista</span>
+        <span>Administrador</span>
     </div>
     <div class="rodape">
         <span>Aplicativo para Android · versão 1.4</span>
@@ -29,7 +30,7 @@
 <!-- ======================================================= COMO USAR ESTE MANUAL -->
 <section>
     <h2 style="font-size:20pt;border:none;margin-top:0">Como usar este manual</h2>
-    <p>Este manual explica, tela por tela, como usar o <strong>CheckFrota</strong> no celular. Você não precisa ler tudo: procure abaixo o seu perfil e vá direto aos capítulos que interessam a você. O índice, na próxima página, tem o número de cada página, e no PDF cada item do índice é clicável.</p>
+    <p>Este é o manual do <strong>administrador</strong>: explica, tela por tela, todas as áreas do <strong>CheckFrota</strong>, porque o administrador vê tudo. Os outros perfis têm manuais próprios, só com o que eles usam: <strong>Manual do Gestor de Frota</strong>, <strong>Manual do Financeiro</strong> e <strong>Manual do Motorista</strong>. Abaixo, veja que capítulos deste manual correspondem a cada perfil. O índice, na próxima página, tem o número de cada página, e no PDF cada item do índice é clicável.</p>
 
     <div class="perfis-grade">
         <div class="perfil-cartao">
@@ -706,7 +707,7 @@
     <tbody>
         <tr><td>Viagem com <strong>“Lançar receita do frete”</strong> ligado (4.3)</td><td>Entrada · Fretes</td><td>Pendente até o cliente pagar, ou já recebida se a chave “Já foi recebido” estiver ligada.</td></tr>
         <tr><td><strong>Manutenção</strong> (3.4)</td><td>Saída · Manutenção</td><td>Pendente com vencimento, ou paga com comprovante.</td></tr>
-        <tr><td><strong>Abastecimento</strong> pelo gestor (3.5) ou pelo motorista (4.5)</td><td>Saída · Combustível</td><td>O do motorista chega pendente com a foto da nota, para o financeiro conferir e dar baixa.</td></tr>
+        <tr><td><strong>Abastecimento</strong> lançado pelo gestor (3.5)</td><td>Saída · Combustível</td><td>Pendente com vencimento, ou paga com comprovante. O abastecimento registrado pelo <strong>motorista</strong> (4.5) não vira lançamento sozinho: o financeiro recebe o aviso e lança a saída pelo item 5.3.</td></tr>
         <tr><td><strong>Financiamento</strong> (5.6)</td><td>Uma saída por parcela</td><td>Todas as parcelas futuras ficam pendentes, cada uma no seu mês.</td></tr>
     </tbody>
 </table>

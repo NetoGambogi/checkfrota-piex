@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Financeiro — CheckFrota</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>@page { @bottom-left { content: "CheckFrota · Manual do Financeiro"; } }</style>
+</head>
+<body>
+
+<!-- ======================================================= CAPA -->
+<section class="capa">
+    <img class="logo" src="img/marca-logo.png" alt="">
+    <div class="marca">CHECKFROTA</div>
+    <div class="titulo">Manual do<br>Financeiro</div>
+    <div class="sub">Guia passo a passo para lançar contas a pagar e a receber, dar baixa com comprovante, controlar financiamentos e ler os gráficos financeiros.</div>
+    <div class="perfis">
+        <span>Financeiro</span>
+    </div>
+    <div class="rodape">
+        <span>Aplicativo para Android · versão 1.4</span>
+        <span>Novembro de 2026</span>
+    </div>
+</section>
+
+<!-- ======================================================= COMO USAR ESTE MANUAL -->
+<section>
+    <h2 style="font-size:20pt;border:none;margin-top:0">Como usar este manual</h2>
+    <p>Este manual explica, tela por tela, tudo o que o perfil <strong>Financeiro</strong> faz no <strong>CheckFrota</strong>. Se for o seu primeiro acesso, leia os Capítulos 1 e 2. No dia a dia, os Capítulos 3 (lançamentos) e 4 (gráficos) são os mais usados. O índice, na próxima página, tem o número de cada página, e no PDF cada item do índice é clicável.</p>
+
+    <div class="aviso dica"><span class="rotulo">A rotina em poucas linhas</span><p>Confira o aviso de <strong>contas a vencer</strong> que chega todo dia às 8h. Dê baixa nas contas pagas e nos fretes recebidos, sempre com o comprovante (item 3.4). Lance o que não vem sozinho de outras telas (itens 3.3 e 3.5). Acompanhe a <strong>previsão de caixa</strong> no Dashboard (item 4.2).</p></div>
+
+    <h3>Como ler as imagens</h3>
+    <p>As imagens são telas reais do aplicativo. Os dados que aparecem nelas (empresas, placas, valores e nomes) são fictícios. As marcações em laranja mostram onde olhar e onde tocar:</p>
+    <div class="legenda">
+        <div><span class="amostra-num">1</span> Número do passo, sempre ao lado do celular. A explicação com o mesmo número fica junto da imagem.</div>
+        <div><svg viewBox="0 0 30 12" width="40" height="16" style="flex:none"><rect x="14" y="1" width="15" height="10" rx="2" fill="none" stroke="#EB6834" stroke-width="1.2"/><line x1="1" y1="6" x2="14" y2="6" stroke="#EB6834" stroke-width="1"/><circle cx="14" cy="6" r="1.6" fill="#EB6834"/></svg> A linha leva do número até o contorno fino em volta do botão, campo ou aviso. A tela fica livre para leitura.</div>
+        <div><span class="botao">Salvar</span> Nome de um botão, escrito como aparece no aplicativo.</div>
+        <div><span class="amostra-caixa"></span> Contorno sem número: destaca uma área inteira, como uma lista de opções.</div>
+    </div>
+    <p class="mini">As imagens foram tiradas com uma conta de administrador, que tem mais abas embaixo da tela. No seu celular aparecem só as abas <strong>Dashboard</strong> e <strong>Financeiro</strong>, e o Dashboard abre direto nos gráficos financeiros.</p>
+
+    <div class="avisos-exemplo">
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Atalhos e dicas para ganhar tempo.</p></div>
+        <div class="aviso atencao"><span class="rotulo">Atenção</span><p>Cuidados para não errar um registro.</p></div>
+        <div class="aviso importante"><span class="rotulo">Importante</span><p>Ações que não podem ser desfeitas.</p></div>
+    </div>
+</section>
+
+<!-- ======================================================= ÍNDICE -->
+<nav class="indice">
+    <h2>Índice</h2>
+    <ol>
+        <li><a href="#c1"><span class="t"><span class="n">1</span>Introdução</span><span class="pg" data-titulo="1. Introdução"></span></a>
+            <ol>
+                <li><a href="#s1-1"><span class="t">1.1 O que é o CheckFrota</span><span class="pg" data-titulo="1.1 O que é o CheckFrota"></span></a></li>
+                <li><a href="#s1-2"><span class="t">1.2 O que você precisa</span><span class="pg" data-titulo="1.2 O que você precisa"></span></a></li>
+                <li><a href="#s1-3"><span class="t">1.3 Como instalar o aplicativo</span><span class="pg" data-titulo="1.3 Como instalar o aplicativo"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c2"><span class="t"><span class="n">2</span>Primeiros passos</span><span class="pg" data-titulo="2. Primeiros passos"></span></a>
+            <ol>
+                <li><a href="#s2-1"><span class="t">2.1 Entrar no aplicativo</span><span class="pg" data-titulo="2.1 Entrar no aplicativo"></span></a></li>
+                <li><a href="#s2-2"><span class="t">2.2 Primeiro acesso: aguardando aprovação</span><span class="pg" data-titulo="2.2 Primeiro acesso: aguardando aprovação"></span></a></li>
+                <li><a href="#s2-3"><span class="t">2.3 Conhecendo a tela</span><span class="pg" data-titulo="2.3 Conhecendo a tela"></span></a></li>
+                <li><a href="#s2-4"><span class="t">2.4 Notificações</span><span class="pg" data-titulo="2.4 Notificações"></span></a></li>
+                <li><a href="#s2-5"><span class="t">2.5 Perfil e sair da conta</span><span class="pg" data-titulo="2.5 Perfil e sair da conta"></span></a></li>
+                <li><a href="#s2-6"><span class="t">2.6 Comandos que se repetem em todo o app</span><span class="pg" data-titulo="2.6 Comandos que se repetem em todo o app"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c3"><span class="t"><span class="n">3</span>Lançamentos financeiros</span><span class="pg" data-titulo="3. Lançamentos financeiros"></span></a>
+            <ol>
+                <li><a href="#s3-1"><span class="t">3.1 A tela Financeiro</span><span class="pg" data-titulo="3.1 A tela Financeiro"></span></a></li>
+                <li><a href="#s3-2"><span class="t">3.2 Consultar lançamentos e usar os filtros</span><span class="pg" data-titulo="3.2 Consultar lançamentos e usar os filtros"></span></a></li>
+                <li><a href="#s3-3"><span class="t">3.3 Novo lançamento</span><span class="pg" data-titulo="3.3 Novo lançamento"></span></a></li>
+                <li><a href="#s3-4"><span class="t">3.4 Dar baixa: marcar como pago</span><span class="pg" data-titulo="3.4 Dar baixa: marcar como pago"></span></a></li>
+                <li><a href="#s3-5"><span class="t">3.5 O que chega da frota</span><span class="pg" data-titulo="3.5 O que chega da frota"></span></a></li>
+                <li><a href="#s3-6"><span class="t">3.6 Financiamentos</span><span class="pg" data-titulo="3.6 Financiamentos"></span></a></li>
+                <li><a href="#s3-7"><span class="t">3.7 Categorias e formas de pagamento</span><span class="pg" data-titulo="3.7 Categorias e formas de pagamento"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c4"><span class="t"><span class="n">4</span>Leitura dos gráficos financeiros</span><span class="pg" data-titulo="4. Leitura dos gráficos financeiros"></span></a>
+            <ol>
+                <li><a href="#s4-1"><span class="t">4.1 Abrir o Dashboard e escolher o período</span><span class="pg" data-titulo="4.1 Abrir o Dashboard e escolher o período"></span></a></li>
+                <li><a href="#s4-2"><span class="t">4.2 Dashboard financeiro</span><span class="pg" data-titulo="4.2 Dashboard financeiro"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c5"><span class="t"><span class="n">5</span>Solução de problemas</span><span class="pg" data-titulo="5. Solução de problemas"></span></a>
+            <ol>
+                <li><a href="#s5-1"><span class="t">5.1 Falha de permissão: câmera e notificações</span><span class="pg" data-titulo="5.1 Falha de permissão: câmera e notificações"></span></a></li>
+                <li><a href="#s5-2"><span class="t">5.2 Sessão expirada</span><span class="pg" data-titulo="5.2 Sessão expirada"></span></a></li>
+                <li><a href="#s5-3"><span class="t">5.3 Mensagens comuns e o que fazer</span><span class="pg" data-titulo="5.3 Mensagens comuns e o que fazer"></span></a></li>
+            </ol>
+        </li>
+        <li><a href="#c6"><span class="t"><span class="n">6</span>Consulta rápida</span><span class="pg" data-titulo="6. Consulta rápida"></span></a>
+            <ol>
+                <li><a href="#s6-1"><span class="t">6.1 Onde encontro?</span><span class="pg" data-titulo="6.1 Onde encontro?"></span></a></li>
+                <li><a href="#s6-2"><span class="t">6.2 Glossário</span><span class="pg" data-titulo="6.2 Glossário"></span></a></li>
+            </ol>
+        </li>
+    </ol>
+</nav>
+
+<!-- ======================================================= 1. INTRODUÇÃO -->
+<header class="capitulo" id="c1">
+    <div class="num">CAPÍTULO 1</div>
+    <h1>1. Introdução</h1>
+    <p>O que o aplicativo faz pelo financeiro e o que é preciso para começar.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s1-1">1.1 O que é o CheckFrota</h2>
+<p>O <strong>CheckFrota</strong> é um aplicativo para celular que reúne o controle da frota e do dinheiro de uma transportadora. No perfil <strong>Financeiro</strong>, você cuida do caixa:</p>
+<ul>
+    <li><strong>Lançamentos:</strong> contas a pagar (saídas) e a receber (entradas), com vencimento e comprovante.</li>
+    <li><strong>Baixas:</strong> marcar as contas como pagas ou recebidas, com a forma de pagamento e o comprovante.</li>
+    <li><strong>Financiamentos:</strong> compras parceladas, como caminhões, com uma conta por parcela.</li>
+    <li><strong>Configurações:</strong> categorias (combustível, fretes, salários…) e formas de pagamento (Pix, boleto…).</li>
+    <li><strong>Gráficos financeiros:</strong> saldo, entradas e saídas, previsão de caixa, despesas por categoria e próximos vencimentos.</li>
+</ul>
+<p>Boa parte das contas chega sozinha: quando a gestão da frota lança uma manutenção, um abastecimento ou o frete de uma viagem, a conta aparece nos seus lançamentos e você recebe um aviso (item 3.5).</p>
+<p>No aplicativo, você tem duas abas embaixo da tela: <strong>Dashboard</strong> (os gráficos financeiros) e <strong>Financeiro</strong> (lançamentos, financiamentos e configurações). Veículos, viagens e ocorrências ficam com a gestão da frota.</p>
+
+<h2 id="s1-2">1.2 O que você precisa</h2>
+<ul>
+    <li>Um celular <strong>Android 6.0 ou mais novo</strong>, com a Play Store (Google Play Services).</li>
+    <li>Uma <strong>conta Google</strong> (Gmail) para entrar. O aplicativo não usa senha própria.</li>
+    <li><strong>Internet</strong>: as telas do financeiro precisam de conexão para carregar e gravar.</li>
+</ul>
+
+<h2 id="s1-3">1.3 Como instalar o aplicativo</h2>
+<p>O CheckFrota é instalado a partir de um arquivo enviado pela empresa (com o nome terminado em <strong>.apk</strong>), e não pela Play Store.</p>
+<ol class="passos">
+    <li data-n="1">Receba o arquivo <strong>.apk</strong> no celular (por WhatsApp, e-mail ou Google Drive) e toque nele para abrir.</li>
+    <li data-n="2">Na primeira vez, o Android pede para permitir <strong>“Instalar apps desconhecidos”</strong> para o aplicativo que abriu o arquivo (WhatsApp, Arquivos ou Chrome). Toque em <span class="botao claro">Configurações</span>, ative a opção e volte.</li>
+    <li data-n="3">Toque em <span class="botao">Instalar</span>. Se o Play Protect mostrar um aviso de “app desconhecido”, toque em <strong>Mais detalhes</strong> e depois em <strong>Instalar mesmo assim</strong>.</li>
+    <li data-n="4">Pronto: o ícone do <strong>CheckFrota</strong> aparece junto com os outros aplicativos.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica</span><p>Para atualizar, basta instalar o arquivo da versão nova por cima. Seus dados ficam guardados no servidor e não se perdem. A versão instalada aparece na tela de Perfil (item 2.5).</p></div>
+
+<!-- ======================================================= 2. PRIMEIROS PASSOS -->
+<header class="capitulo" id="c2">
+    <div class="num">CAPÍTULO 2</div>
+    <h1>2. Primeiros passos</h1>
+    <p>Como entrar, o que fazer no primeiro acesso e como se localizar em qualquer tela do aplicativo.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s2-1">2.1 Entrar no aplicativo</h2>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@84,723,996,870@b"><img src="img/01-login.jpg" alt="Tela de login"></div><figcaption>Tela de entrada</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="2@60,1920,1020,2100 | 3@839,2160,1000,2240@e"><img src="img/02-login-conta.jpg" alt="Escolha da conta Google"></div><figcaption>Escolha da conta Google</figcaption></figure>
+</div>
+<ol class="passos">
+    <li data-n="1">Abra o CheckFrota e toque em <span class="botao">Entrar com o Google</span>.</li>
+    <li data-n="2">O Android mostra as contas Google do celular. Confira se é a conta certa (a que o administrador vai aprovar).</li>
+    <li data-n="3">Toque em <span class="botao">Continuar</span>. Em poucos segundos abre o Dashboard financeiro.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica</span><p>Você só precisa entrar uma vez. O aplicativo mantém você conectado enquanto for usado pelo menos uma vez a cada <strong>7 dias</strong>. Depois disso, ele pede para entrar de novo (item 5.2).</p></div>
+
+<h2 id="s2-2">2.2 Primeiro acesso: aguardando aprovação</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@130,1100,950,1250 | 2@84,1514,996,1646"><img src="img/03-pendente.jpg" alt="Aguardando aprovação"></div></figure>
+    <div>
+        <p>Na primeira vez que você entra, a conta fica <strong>pendente</strong> até o administrador liberar o acesso com o perfil <strong>financeiro</strong>.</p>
+        <ol class="passos">
+            <li data-n="1">A tela mostra quando o acesso foi solicitado e o status <strong>PENDENTE</strong>.</li>
+            <li data-n="2">Toque em <span class="botao">VOLTAR PARA LOGIN</span> e aguarde. Você recebe o aviso <strong>“Acesso liberado”</strong> quando o administrador aprovar. Depois, entre de novo com a mesma conta Google.</li>
+        </ol>
+    </div>
+</div>
+
+<h2 id="s2-3">2.3 Conhecendo a tela</h2>
+<p>Todas as telas seguem o mesmo desenho. Depois de aprender uma, você sabe se localizar em todas.</p>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@30,150,560,290 | 2@805,165,905,275 | 3@935,160,1045,280 | 4@0,2190,1080,2337"><img src="img/20-financeiro-inicio.jpg" alt="Estrutura da tela"></div></figure>
+    <div>
+        <ol class="passos">
+            <li data-n="1"><strong>Título:</strong> mostra em que tela você está. Nas telas internas aparece uma seta <strong>←</strong> à esquerda para voltar.</li>
+            <li data-n="2"><strong>Sino:</strong> abre as notificações. O número vermelho mostra quantas ainda não foram lidas (item 2.4).</li>
+            <li data-n="3"><strong>Seu perfil:</strong> a bolinha com a sua inicial abre a tela de perfil, onde você vê a versão do app e pode sair da conta (item 2.5).</li>
+            <li data-n="4"><strong>Abas:</strong> no seu perfil aparecem <strong>Dashboard</strong> e <strong>Financeiro</strong>. A aba atual fica escura. (A imagem é de um administrador, que tem também Frota e Usuários.)</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Para atualizar qualquer lista, <strong>puxe a tela para baixo</strong> com o dedo e solte.</p></div>
+    </div>
+</div>
+
+<h2 id="s2-4">2.4 Notificações</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,530,1028,830 | 2@630,350,1035,415"><img src="img/04-notificacoes.jpg" alt="Notificações"></div></figure>
+    <div>
+        <p>O aplicativo avisa quando algo importante acontece. Os avisos aparecem no sino e também chegam como notificação no celular, mesmo com o app fechado.</p>
+        <ol class="passos">
+            <li data-n="1">Cada aviso mostra o que aconteceu e quando. Nos avisos de contas, toque para abrir os <strong>lançamentos pendentes</strong> já filtrados.</li>
+            <li data-n="2"><span class="botao claro">Marcar todas como lidas</span> zera o número vermelho do sino.</li>
+        </ol>
+        <p class="mini">Avisos que o financeiro recebe: <strong>nova conta a pagar</strong> (manutenção ou abastecimento lançado pela frota), <strong>nova receita a receber</strong> (frete de uma viagem), <strong>abastecimento registrado</strong> por um motorista, e o resumo de <strong>contas a vencer</strong>, todo dia às 8h, com as vencidas, as que vencem hoje e as dos próximos dias.</p>
+        <div class="aviso dica"><span class="rotulo">Dica</span><p>Você não recebe aviso das ações que você mesmo fez.</p></div>
+    </div>
+</div>
+
+<h2 id="s2-5">2.5 Perfil e sair da conta</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@330,600,750,800 | 2@63,923,1017,1049@b | 3@420,2215,660,2290"><img src="img/05-perfil.jpg" alt="Perfil"></div></figure>
+    <div>
+        <p>Toque na bolinha com a sua inicial, no canto superior direito.</p>
+        <ol class="passos">
+            <li data-n="1">Seu nome e o seu perfil de acesso.</li>
+            <li data-n="2"><span class="botao vermelho">Sair</span> desconecta a sua conta deste celular. Use isso se o aparelho for passar para outra pessoa.</li>
+            <li data-n="3">Versão do aplicativo instalada. Informe esse número ao pedir ajuda.</li>
+        </ol>
+    </div>
+</div>
+
+<h2 id="s2-6">2.6 Comandos que se repetem em todo o app</h2>
+<p>Estes elementos aparecem em várias telas e funcionam sempre do mesmo jeito.</p>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,455,1028,585 | 2@880,1950,1030,2170@e | 3@53,795,1028,1015"><img src="img/21-lancamentos-lista.jpg" alt="Lista com busca e botão +"></div></figure>
+    <div>
+        <h3 style="margin-top:0">Listas</h3>
+        <ol class="passos">
+            <li data-n="1"><strong>Busca:</strong> digite parte do que procura (uma placa, um cliente, um fornecedor) e a lista filtra na hora.</li>
+            <li data-n="2"><strong>Botão +</strong> (redondo, azul, no canto de baixo): cria um registro novo.</li>
+            <li data-n="3"><strong>Toque em um item</strong> para abrir, conferir, dar baixa, alterar ou excluir.</li>
+        </ol>
+        <h3>Formulários</h3>
+        <ul class="passos">
+            <li class="sem-numero">Campos que abrem uma lista de opções (categoria, forma de pagamento…) são escolhidos com um toque.</li>
+            <li class="sem-numero">Os botões azuis largos no fim do formulário (<span class="botao">Salvar</span>) gravam o registro. Os vermelhos (<span class="botao vermelho">Excluir…</span>) pedem confirmação antes de apagar.</li>
+            <li class="sem-numero">Se faltar alguma informação, aparece uma mensagem em <span style="color:var(--vermelho)">vermelho</span> no topo do formulário dizendo o que corrigir.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- ======================================================= 3. LANÇAMENTOS FINANCEIROS -->
+<header class="capitulo" id="c3">
+    <div class="num">CAPÍTULO 3</div>
+    <h1>3. Lançamentos financeiros</h1>
+    <p>Contas a pagar e a receber, comprovantes, financiamentos, categorias e formas de pagamento.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s3-1">3.1 A tela Financeiro</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,385,1028,680 | 2@53,880,1028,1030 | 3@53,1125,1028,1280 | 4@53,1500,1028,1905"><img src="img/20-financeiro-inicio.jpg" alt="Tela Financeiro"></div></figure>
+    <div>
+        <ol class="passos">
+            <li data-n="1"><strong>Saldo atual</strong>: tudo o que já entrou menos tudo o que já saiu. <strong>Previsto</strong>: como o saldo fica se todas as contas pendentes forem pagas e recebidas.</li>
+            <li data-n="2"><strong>Lançamentos</strong>: o extrato completo de entradas e saídas (itens 3.2 a 3.4).</li>
+            <li data-n="3"><strong>Financiamentos</strong>: compras parceladas, como caminhões financiados (item 3.6).</li>
+            <li data-n="4"><strong>Configurações</strong>: categorias (combustível, fretes, salários…) e formas de pagamento (Pix, boleto…) (item 3.7).</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Palavras deste capítulo</span><p><strong>Entrada</strong> (ou receita) é dinheiro que entra, como o frete recebido. <strong>Saída</strong> (ou despesa) é dinheiro que sai, como diesel ou manutenção. <strong>Pendente</strong> é a conta ainda não paga ou não recebida. <strong>Pago</strong> é a conta quitada.</p></div>
+    </div>
+</div>
+
+<h2 id="s3-2">3.2 Consultar lançamentos e usar os filtros</h2>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@53,455,1028,585 | 2@850,355,1035,425@e | 3@53,675,1028,732 | 4@53,795,1028,1015 | 5@880,1950,1030,2170@e"><img src="img/21-lancamentos-lista.jpg" alt="Lançamentos"></div><figcaption>Financeiro → Lançamentos</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="6@53,675,1028,802 | 7@53,818,1028,945 | 8@88,1075,995,1205 | 9@88,1212,995,1392"><img src="img/22-lancamentos-filtros.jpg" alt="Filtros"></div><figcaption>Filtros abertos</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1"><strong>Busca</strong> pela descrição (ex.: placa, cliente, fornecedor).</li>
+    <li data-n="2"><span class="botao claro">Filtros</span> abre e fecha as opções de filtro.</li>
+    <li data-n="3">Resumo dos filtros em uso: tipo, status e período.</li>
+    <li data-n="4">Cada lançamento mostra descrição, categoria, data, valor e status: <span style="color:var(--verde);font-weight:700">Pago</span> ou <span style="color:var(--ambar);font-weight:700">Pendente</span>. Toque para abrir.</li>
+    <li data-n="5">Toque em <strong>+</strong> para um lançamento novo (item 3.3).</li>
+    <li data-n="6"><strong>Tipo</strong>: todos, só entradas ou só saídas.</li>
+    <li data-n="7"><strong>Status</strong>: todos, só pendentes ou só pagos.</li>
+    <li data-n="8"><strong>Período por</strong>: data de <strong>vencimento</strong> (para ver o que vence) ou de <strong>pagamento</strong> (para conferir o que foi pago).</li>
+    <li data-n="9"><strong>De / Até</strong>: as datas do período.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Atalho para contas vencidas</span><p>No Dashboard financeiro, o aviso vermelho <strong>“Atenção: contas vencidas”</strong> abre esta lista já filtrada com as saídas pendentes vencidas (item 4.2).</p></div>
+
+<h2 id="s3-3" class="nova-pagina">3.3 Novo lançamento</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@53,304,1028,417 | 2@88,529,994,645 | 3@88,764,994,880 | 4@88,996,994,1112 | 5@88,1229,994,1345 | 6@88,1462,994,1578 | 7@53,1660,1028,1728 | 8@88,1869,994,1985"><img src="img/23-lancamento-preenchido.jpg" alt="Novo lançamento"></div></figure>
+    <div>
+        <p>Use para qualquer entrada ou saída que <strong>não</strong> venha sozinha da frota (veja o item 3.5): salários, aluguel, impostos, um frete avulso, o abastecimento registrado por um motorista…</p>
+        <ol class="passos">
+            <li data-n="1"><strong>Tipo</strong>: <strong>Entrada</strong> (dinheiro que entra) ou <strong>Saída</strong> (dinheiro que sai).</li>
+            <li data-n="2"><strong>Descrição</strong>: algo que você reconheça depois (ex.: “Frete Curitiba x Joinville”).</li>
+            <li data-n="3"><strong>Valor</strong> em reais.</li>
+            <li data-n="4"><strong>Data de vencimento</strong>: quando a conta vence ou deve ser recebida.</li>
+            <li data-n="5"><strong>Categoria</strong>: muda conforme o tipo (receitas ou despesas).</li>
+            <li data-n="6"><strong>Forma de pagamento</strong>: obrigatória para lançar já como pago.</li>
+            <li data-n="7"><strong>Já foi pago / Já foi recebido</strong>: ligue se o dinheiro já entrou ou saiu.</li>
+            <li data-n="8"><strong>Data do pagamento</strong>: aparece quando a chave acima está ligada.</li>
+        </ol>
+        <p>Por fim, anexe o comprovante se quiser e toque em <span class="botao">Salvar</span>.</p>
+    </div>
+</div>
+<div class="duas-telas">
+    <figure class="tela"><div class="celular" data-marcas="-@91,1000,989,1440"><img src="img/23-lancamento-categoria.jpg" alt="Escolher categoria"></div><figcaption>Escolha da categoria</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="1@70,1105,1010,1231 | 2@70,1231,1010,1357"><img src="img/23-lancamento-anexar.jpg" alt="Anexar comprovante"></div><figcaption>Anexar comprovante: (1) tirar foto ou (2) escolher um arquivo</figcaption></figure>
+</div>
+
+<h2 id="s3-4">3.4 Dar baixa: marcar como pago</h2>
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@88,1044,994,1160 | 2@88,1277,994,1393 | 3@53,1430,1028,1680 | 4@53,1942,1028,2074@e | 5@53,2121,1028,2253"><img src="img/24-lancamento-pendente-2.jpg" alt="Lançamento pendente"></div></figure>
+    <div>
+        <p>Quando uma conta pendente é paga (ou um frete é recebido), abra o lançamento na lista e:</p>
+        <ol class="passos">
+            <li data-n="1">Escolha a <strong>Forma de pagamento</strong>. Sem ela, o app não deixa dar baixa.</li>
+            <li data-n="2">Confira a <strong>Data do pagamento</strong> (vem a de hoje).</li>
+            <li data-n="3">Anexe o <strong>comprovante</strong>. Para despesas de abastecimento e de manutenção ele é <strong>obrigatório</strong>.</li>
+            <li data-n="4">Toque em <span class="botao">Marcar como pago</span>. O status passa a <strong>Pago</strong>, o saldo é atualizado e quem lançou a conta (por exemplo, o gestor que lançou a manutenção) é avisado.</li>
+            <li data-n="5"><span class="botao vermelho">Excluir lançamento</span> apaga o lançamento, depois de pedir confirmação.</li>
+        </ol>
+        <div class="aviso importante"><span class="rotulo">Importante</span><p>Lançamentos que vieram de uma viagem, de um abastecimento, de uma manutenção ou de uma parcela de financiamento devem ter valor, data e descrição corrigidos <strong>na tela de origem</strong>. Se o erro estiver em uma manutenção, um abastecimento ou uma viagem, peça a correção à gestão da frota. Assim os dois lados continuam batendo.</p></div>
+    </div>
+</div>
+
+<h2 id="s3-5">3.5 O que chega da frota</h2>
+<p>Para ninguém precisar digitar a mesma coisa duas vezes, estes registros da gestão da frota criam o lançamento financeiro sozinhos. Você recebe um aviso a cada um:</p>
+<table>
+    <thead><tr><th style="width:32%">Quando a frota registra…</th><th style="width:22%">Vira no financeiro</th><th>Detalhes</th></tr></thead>
+    <tbody>
+        <tr><td>Viagem com <strong>“Lançar receita do frete”</strong> ligado</td><td>Entrada · Fretes</td><td>Pendente até o cliente pagar (com a previsão de recebimento como vencimento), ou já recebida se a frota marcou “Já foi recebido”.</td></tr>
+        <tr><td><strong>Manutenção</strong></td><td>Saída · Manutenção</td><td>Pendente com vencimento, ou já paga com comprovante.</td></tr>
+        <tr><td><strong>Abastecimento</strong> lançado pela gestão da frota</td><td>Saída · Combustível</td><td>Pendente com vencimento, ou já paga com comprovante.</td></tr>
+        <tr><td><strong>Financiamento</strong> (lançado por você, item 3.6)</td><td>Uma saída por parcela</td><td>Todas as parcelas futuras ficam pendentes, cada uma no seu mês.</td></tr>
+    </tbody>
+</table>
+<div class="aviso atencao"><span class="rotulo">Abastecimento registrado pelo motorista</span><p>Quando um <strong>motorista</strong> registra um abastecimento na estrada, você recebe o aviso <strong>“Abastecimento registrado”</strong>, com o motorista, a placa, o posto, os litros e o valor. Esse abastecimento <strong>não</strong> vira lançamento sozinho: lance a saída em <strong>Combustível</strong> pelo item 3.3, com os dados do aviso. A foto da nota enviada pelo motorista fica com a gestão da frota, que pode encaminhá-la para você anexar como comprovante.</p></div>
+
+<h2 id="s3-6">3.6 Financiamentos</h2>
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@850,355,1035,425 | 2@53,700,1028,930 | 3@880,1950,1030,2170@e"><img src="img/30-financiamentos-lista.jpg" alt="Financiamentos"></div><figcaption>Financeiro → Financiamentos</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="4@60,622,1020,1292 | 5@60,1322,1020,1758 | 6@60,1788,1020,1995 | 7@53,2061,1028,2193"><img src="img/31-financiamento-novo-1.jpg" alt="Novo financiamento"></div><figcaption>Novo financiamento</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="8@53,340,1028,700 | 9@53,960,1028,1135 | 10@53,765,1028,881"><img src="img/32-financiamento-detalhe-1.jpg" alt="Parcelas"></div><figcaption>Parcelas do financiamento</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1"><strong>Filtros</strong>: todos, só pendentes ou só concluídos (todas as parcelas pagas).</li>
+    <li data-n="2">Cada financiamento mostra a descrição, a categoria, quantas parcelas já foram pagas, o valor total e o valor da parcela.</li>
+    <li data-n="3">Toque em <strong>+</strong> para lançar uma compra parcelada.</li>
+    <li data-n="4"><strong>Descrição</strong> (ex.: “Carreta Randon 2025”), <strong>Categoria</strong> e <strong>Forma de pagamento</strong>.</li>
+    <li data-n="5"><strong>Valor da parcela</strong>, <strong>Quantidade de parcelas</strong> e <strong>Dia do vencimento</strong> (de 1 a 31).</li>
+    <li data-n="6"><strong>Mês da primeira parcela</strong>.</li>
+    <li data-n="7"><span class="botao">Salvar financiamento</span>: o app cria uma conta pendente para cada parcela.</li>
+    <li data-n="8">Ao abrir um financiamento: o total e o andamento (ex.: 15/48 parcelas pagas).</li>
+    <li data-n="9">Cada parcela tem a data e o status. Toque nela para dar baixa, como em qualquer lançamento (3.4).</li>
+    <li data-n="10"><span class="botao vermelho">Excluir financiamento</span> remove o financiamento e as suas parcelas.</li>
+</ol>
+
+<h2 id="s3-7">3.7 Categorias e formas de pagamento</h2>
+<p>São as listas usadas nos lançamentos. Mantenha-as organizadas para os gráficos de “Receitas e despesas por categoria” fazerem sentido.</p>
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@53,680,1028,796 | 2@53,880,1028,1040"><img src="img/26-categorias-lista.jpg" alt="Categorias"></div><figcaption>Configurações → Categorias</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@53,500,1028,640 | 4@60,670,1020,1340 | 5@53,1404,1028,1536"><img src="img/27-categoria-editar.jpg" alt="Editar categoria"></div><figcaption>Editar categoria</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="6@60,440,1020,640 | 7@53,710,1028,842 | 8@53,889,1028,1021"><img src="img/29-forma-editar.jpg" alt="Forma de pagamento"></div><figcaption>Forma de pagamento</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Categorias separadas em abas: <strong>Despesas</strong> e <strong>Receitas</strong>. O <strong>+</strong> cria uma nova.</li>
+    <li data-n="2">Cada categoria tem nome, descrição e um ícone.</li>
+    <li data-n="3"><strong>Tipo</strong>: Despesa ou Receita.</li>
+    <li data-n="4"><strong>Nome</strong>, <strong>Descrição</strong> e <strong>Ícone</strong> (combustível, manutenção, pedágio, seguro ou outros).</li>
+    <li data-n="5"><span class="botao">Salvar</span>.</li>
+    <li data-n="6">Forma de pagamento: só o <strong>Nome</strong> (Pix, Boleto, Cartão combustível…).</li>
+    <li data-n="7"><span class="botao">Salvar</span>.</li>
+    <li data-n="8"><span class="botao vermelho">Excluir forma de pagamento</span>.</li>
+</ol>
+<div class="aviso atencao"><span class="rotulo">Atenção</span><p>Excluir uma categoria ou forma de pagamento tira ela das listas de escolha, mas não apaga os lançamentos antigos que a usavam. Antes de excluir, prefira renomear, para manter o histórico organizado. As categorias também aparecem para a gestão da frota ao lançar manutenções, abastecimentos e fretes.</p></div>
+
+<!-- ======================================================= 4. LEITURA DOS GRÁFICOS FINANCEIROS -->
+<header class="capitulo" id="c4">
+    <div class="num">CAPÍTULO 4</div>
+    <h1>4. Leitura dos gráficos financeiros</h1>
+    <p>O que cada número e cada gráfico do Dashboard financeiro quer dizer, e que decisões ele ajuda a tomar.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s4-1">4.1 Abrir o Dashboard e escolher o período</h2>
+<p>Toque na aba <strong>Dashboard</strong>, embaixo. No seu perfil, ele abre direto nos gráficos <strong>financeiros</strong>.</p>
+<ol class="passos">
+    <li data-n="1">No topo, escolha o período dos gráficos: <strong>3</strong>, <strong>6</strong> ou <strong>12 meses</strong>.</li>
+</ol>
+<div class="aviso dica"><span class="rotulo">Dica para todos os gráficos</span><p><strong>Toque em um mês</strong> (uma coluna ou um ponto) para ver os valores daquele mês em cima do gráfico. A coluna destacada em cinza é o mês selecionado, que no começo é o mês atual.</p></div>
+<div class="aviso atencao"><span class="rotulo">O mês atual ainda não acabou</span><p>A última coluna normalmente é menor porque o mês está em andamento. Não compare o mês atual com meses fechados sem levar isso em conta.</p></div>
+<div class="aviso atencao"><span class="rotulo">Os gráficos dependem das baixas</span><p>Entradas e saídas contam só o que foi <strong>marcado como pago</strong>, pela data do pagamento. Dar baixa em dia (item 3.4) mantém os gráficos e o saldo certos.</p></div>
+
+<h2 id="s4-2" class="nova-pagina">4.2 Dashboard financeiro</h2>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-fin-resumo.jpg" alt="Resumo financeiro"></div></figure>
+    <div>
+        <p class="pergunta">“Quanto dinheiro eu tenho e quanto ainda vai entrar e sair?”</p>
+        <div class="como-ler"><h4>Como ler</h4><ul>
+            <li><strong>Saldo atual</strong>: tudo o que já entrou menos tudo o que já saiu. Em vermelho com sinal de menos, o caixa está negativo.</li>
+            <li><strong>Previsto com todos os pendentes</strong>: o saldo se todas as contas em aberto forem pagas e recebidas.</li>
+            <li><strong>Atenção: contas vencidas</strong>: quantas saídas pendentes já passaram do vencimento, e o total. Toque para ver a lista.</li>
+            <li><strong>Entradas / Saídas no mês</strong>: o que entrou e saiu de fato no mês atual.</li>
+            <li><strong>A receber / A pagar (pendente)</strong>: o total em aberto de cada lado.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-fin-entradas-saidas.jpg" alt="Entradas x saídas"></div></figure>
+    <div>
+        <p class="pergunta">“Estou ganhando mais do que gastando?”</p>
+        <div class="como-ler"><h4>Como ler: Entradas × saídas</h4><ul>
+            <li>Cada mês tem duas colunas: <span style="color:#2A78D6;font-weight:700">azul = entradas</span> e <span style="color:#EB6834;font-weight:700">laranja = saídas</span>.</li>
+            <li>Conta só o que foi <strong>pago de verdade</strong>, pela data do pagamento. Contas pendentes não entram.</li>
+            <li>Laranja maior que azul: naquele mês saiu mais dinheiro do que entrou. O <strong>Resultado do mês</strong>, no topo, mostra a diferença.</li>
+            <li>Vários meses seguidos com laranja maior pedem atenção: corte de custos ou cobrança de fretes em aberto.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-fin-previsao.jpg" alt="Previsão de fluxo de caixa"></div></figure>
+    <div>
+        <p class="pergunta">“Vai faltar dinheiro nos próximos meses?”</p>
+        <div class="como-ler"><h4>Como ler: Previsão de fluxo de caixa</h4><ul>
+            <li>A linha mostra o <strong>saldo previsto ao fim de cada um dos próximos meses</strong>.</li>
+            <li>Abaixo da linha de R$ 0, o caixa fica negativo. O app escreve o aviso embaixo do gráfico (⚠).</li>
+            <li><strong>Lançamentos</strong>: usa só as contas já lançadas (pendentes a pagar e a receber).</li>
+            <li><strong>Tendência histórica</strong>: para cada categoria, usa o maior valor entre o já lançado e a média dos últimos 6 meses. É mais realista para despesas que ainda não foram lançadas, como o diesel do mês que vem.</li>
+        </ul></div>
+        <div class="aviso dica"><span class="rotulo">Use assim</span><p>Se a linha desce, antecipe a cobrança dos fretes a receber, renegocie vencimentos ou adie compras.</p></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-fin-despesas.jpg" alt="Despesas por categoria"></div></figure>
+    <div>
+        <p class="pergunta">“Para onde está indo o dinheiro?”</p>
+        <div class="como-ler"><h4>Como ler: Receitas e despesas por categoria</h4><ul>
+            <li>Cada barra é uma categoria, com o valor e a porcentagem do total no período.</li>
+            <li>A barra mais longa é onde mais se gasta (ou de onde mais se recebe).</li>
+            <li>O gráfico de <strong>Receitas por categoria</strong> funciona igual e mostra também qual é a maior receita.</li>
+            <li>Categorias pequenas são agrupadas em <strong>Outras</strong>.</li>
+        </ul></div>
+    </div>
+</div>
+
+<div class="grafico">
+    <figure class="tela"><div class="recorte"><img src="img/g-fin-vencimentos.jpg" alt="Próximos vencimentos"></div></figure>
+    <div>
+        <p class="pergunta">“O que eu preciso pagar ou cobrar agora?”</p>
+        <div class="como-ler"><h4>Como ler: Próximos vencimentos</h4><ul>
+            <li>As contas pendentes, da mais antiga para a mais nova.</li>
+            <li>Seta para cima com <strong>+</strong>: valor a receber. Seta para baixo com <strong>−</strong>: valor a pagar.</li>
+            <li><span style="color:var(--vermelho);font-weight:700">Venceu em…</span> em vermelho: já passou do vencimento.</li>
+            <li>No fim da lista, <strong>Ver lançamentos pendentes</strong> abre a lista completa.</li>
+        </ul></div>
+    </div>
+</div>
+
+<!-- ======================================================= 5. SOLUÇÃO DE PROBLEMAS -->
+<header class="capitulo" id="c5">
+    <div class="num">CAPÍTULO 5</div>
+    <h1>5. Solução de problemas</h1>
+    <p>O que fazer quando o app pede permissão, quando a sessão expira e o que significam as mensagens mais comuns.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s5-1">5.1 Falha de permissão: câmera e notificações</h2>
+<p>O Android pergunta, na primeira vez, se o CheckFrota pode usar a <strong>câmera</strong> (para fotografar comprovantes) e enviar <strong>notificações</strong> (como o aviso diário de contas a vencer). Se a resposta for “Não permitir”, o recurso deixa de funcionar até você liberar.</p>
+
+<div class="tres-telas">
+    <figure class="tela"><div class="celular" data-marcas="1@133,1164,947,1311@e"><img src="img/90-permissao-camera.jpg" alt="Permissão da câmera"></div><figcaption>Pedido da câmera</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="2@40,345,1040,415"><img src="img/90-permissao-negada.jpg" alt="Câmera negada"></div><figcaption>Câmera negada</figcaption></figure>
+    <figure class="tela"><div class="celular" data-marcas="3@133,1243,947,1390@e"><img src="img/92-permissao-notificacao.jpg" alt="Permissão de notificações"></div><figcaption>Pedido de notificações</figcaption></figure>
+</div>
+<ol class="passos colunas">
+    <li data-n="1">Câmera: toque em <strong>Durante o uso do app</strong>.</li>
+    <li data-n="2">Se negou, ao tentar tirar foto aparece: <em>“Permita o acesso à câmera para fotografar o comprovante.”</em> Libere como explicado abaixo. Enquanto isso, dá para usar <strong>Escolher arquivo</strong>.</li>
+    <li data-n="3">Notificações (Android 13 ou mais novo): toque em <strong>Permitir</strong> logo depois de entrar.</li>
+</ol>
+
+<div class="passo">
+    <figure class="tela"><div class="celular" data-marcas="1@63,1180,1038,1345 | 2@63,1420,1038,1625"><img src="img/94-config-permissoes.jpg" alt="Permissões do app"></div><figcaption>Configurações → Apps → CheckFrota → Permissões</figcaption></figure>
+    <div>
+        <h3 style="margin-top:0">Como liberar uma permissão negada</h3>
+        <ol class="passos">
+            <li class="sem-numero">Abra as <strong>Configurações</strong> do Android.</li>
+            <li class="sem-numero">Toque em <strong>Apps</strong> e depois em <strong>CheckFrota</strong>. Outro caminho: segure o dedo no ícone do CheckFrota e toque em <strong>ⓘ Informações do app</strong>.</li>
+            <li class="sem-numero">Toque em <strong>Permissões</strong>. A tela separa o que está <strong>Permitido</strong> do que está <strong>Não permitido</strong>:</li>
+            <li data-n="1"><strong>Câmera</strong>: deve estar em “Permitido”.</li>
+            <li data-n="2"><strong>Notificações</strong>: se estiver em “Não permitido”, toque e ative <strong>Todas as notificações do app CheckFrota</strong>.</li>
+            <li class="sem-numero">Volte ao CheckFrota e tente de novo.</li>
+        </ol>
+        <div class="aviso dica"><span class="rotulo">Os nomes podem variar</span><p>Os nomes dos menus mudam um pouco entre marcas de celular (Samsung, Motorola, Xiaomi…), mas o caminho é sempre <strong>Configurações → Apps → CheckFrota → Permissões</strong>.</p></div>
+    </div>
+</div>
+
+<h2 id="s5-2">5.2 Sessão expirada</h2>
+<div class="passo pequeno">
+    <figure class="tela"><div class="celular" data-marcas="1@70,1060,1010,1440"><img src="img/91-sessao-expirada.jpg" alt="Sessão expirada"></div></figure>
+    <div>
+        <p>Por segurança, quem passa <strong>7 dias sem abrir o aplicativo</strong> precisa entrar de novo. Também acontece se o administrador mexer no seu acesso.</p>
+        <ol class="passos">
+            <li data-n="1">Aparece a mensagem <strong>“Sessão expirada”</strong>. Toque em <strong>OK</strong>, depois em <span class="botao">Entrar com o Google</span>, e escolha a mesma conta.</li>
+        </ol>
+    </div>
+</div>
+
+<h2 id="s5-3">5.3 Mensagens comuns e o que fazer</h2>
+<table>
+    <thead><tr><th style="width:38%">O que aparece</th><th>O que fazer</th></tr></thead>
+    <tbody>
+        <tr><td>“Login cancelado.”</td><td>Comum na primeira tentativa depois de instalar. Toque em <strong>Entrar com o Google</strong> de novo.</td></tr>
+        <tr><td>“Não foi possível autenticar. Tente novamente.”</td><td>Confira a internet e tente de novo. Se continuar, a conta Google pode não ter acesso: fale com o administrador.</td></tr>
+        <tr><td>Tela “Aguardando aprovação” sempre</td><td>O administrador ainda não liberou a sua conta (item 2.2).</td></tr>
+        <tr><td>“Não foi possível carregar…” (qualquer lista)</td><td>Sem internet ou servidor fora do ar. <strong>Puxe a tela para baixo</strong> para tentar de novo.</td></tr>
+        <tr><td>“Selecione a forma de pagamento antes de marcar como pago.”</td><td>Escolha a forma de pagamento no lançamento e toque de novo em <strong>Marcar como pago</strong>.</td></tr>
+        <tr><td>“Anexe a foto ou o PDF do comprovante…”</td><td>O comprovante é obrigatório para dar baixa em despesas de abastecimento e de manutenção. Toque em <strong>Anexar comprovante</strong>.</td></tr>
+        <tr><td>“O comprovante deve ter no máximo 10 MB.” / “…deve ser uma imagem (JPG, PNG) ou um PDF.”</td><td>Tire uma foto nova pelo próprio app (ela já sai no tamanho certo) ou escolha um arquivo JPG, PNG ou PDF menor.</td></tr>
+        <tr><td>“Lançamento salvo, mas não foi possível atualizar o comprovante.”</td><td>O lançamento foi gravado, mas o arquivo não subiu. Confira a internet e toque em <strong>Salvar</strong> de novo.</td></tr>
+        <tr><td>Toquei no aviso “Abastecimento registrado” e nada abriu</td><td>Esse aviso é só informativo para o financeiro. Lance a despesa pelo item 3.3 (veja o item 3.5).</td></tr>
+        <tr><td>Não recebo notificações</td><td>Libere as notificações (item 5.1) e confira se a economia de bateria não está bloqueando o CheckFrota.</td></tr>
+        <tr><td>O app fecha sozinho ao abrir</td><td>Desinstale, instale a versão mais nova (item 1.3) e entre de novo.</td></tr>
+    </tbody>
+</table>
+<div class="aviso dica"><span class="rotulo">Ao pedir ajuda</span><p>Informe a <strong>versão do app</strong> (tela de Perfil), o seu <strong>perfil</strong>, o <strong>que você estava fazendo</strong> e a <strong>mensagem exata</strong> que apareceu. Se puder, mande um print da tela.</p></div>
+
+<!-- ======================================================= 6. CONSULTA RÁPIDA -->
+<header class="capitulo" id="c6">
+    <div class="num">CAPÍTULO 6</div>
+    <h1>6. Consulta rápida</h1>
+    <p>Para achar uma tela em segundos e entender os termos usados no aplicativo.</p>
+    <div class="para-quem"><span class="etiqueta">FINANCEIRO</span></div>
+</header>
+
+<h2 id="s6-1">6.1 Onde encontro?</h2>
+<table>
+    <thead><tr><th style="width:38%">Quero…</th><th style="width:44%">Caminho no aplicativo</th><th>Item</th></tr></thead>
+    <tbody>
+        <tr><td>Ver o saldo atual e o previsto</td><td>Financeiro (topo da tela), ou Dashboard</td><td>3.1 · 4.2</td></tr>
+        <tr><td>Lançar uma conta a pagar ou a receber</td><td>Financeiro → Lançamentos → +</td><td>3.3</td></tr>
+        <tr><td>Dar baixa em uma conta</td><td>Financeiro → Lançamentos → abrir → Marcar como pago</td><td>3.4</td></tr>
+        <tr><td>Ver só as contas pendentes</td><td>Financeiro → Lançamentos → Filtros → Status: pendentes</td><td>3.2</td></tr>
+        <tr><td>Ver as contas vencidas</td><td>Dashboard → Atenção: contas vencidas</td><td>3.2 · 4.2</td></tr>
+        <tr><td>Lançar o abastecimento de um motorista</td><td>Financeiro → Lançamentos → + (Saída · Combustível)</td><td>3.5</td></tr>
+        <tr><td>Lançar um caminhão financiado</td><td>Financeiro → Financiamentos → +</td><td>3.6</td></tr>
+        <tr><td>Dar baixa em uma parcela</td><td>Financeiro → Financiamentos → abrir → tocar na parcela</td><td>3.6</td></tr>
+        <tr><td>Criar uma categoria ou forma de pagamento</td><td>Financeiro → Configurações</td><td>3.7</td></tr>
+        <tr><td>Saber se vai faltar dinheiro</td><td>Dashboard → Previsão de fluxo de caixa</td><td>4.2</td></tr>
+        <tr><td>Ver a versão do app ou sair da conta</td><td>Bolinha com a sua inicial → Perfil</td><td>2.5</td></tr>
+    </tbody>
+</table>
+
+<h2 id="s6-2">6.2 Glossário</h2>
+<table>
+    <thead><tr><th style="width:28%">Termo</th><th>O que significa</th></tr></thead>
+    <tbody>
+        <tr><td><strong>Entrada / Saída</strong></td><td>Dinheiro que entra (receita) / dinheiro que sai (despesa).</td></tr>
+        <tr><td><strong>Pendente / Pago</strong></td><td>Conta ainda em aberto / conta já quitada.</td></tr>
+        <tr><td><strong>Dar baixa</strong></td><td>Marcar uma conta como paga ou recebida.</td></tr>
+        <tr><td><strong>Vencimento</strong></td><td>A data em que a conta deve ser paga ou recebida.</td></tr>
+        <tr><td><strong>Comprovante</strong></td><td>Foto ou PDF da nota fiscal, do recibo ou do comprovante do Pix.</td></tr>
+        <tr><td><strong>Saldo atual</strong></td><td>Tudo o que já entrou menos tudo o que já saiu.</td></tr>
+        <tr><td><strong>Saldo previsto</strong></td><td>Como o caixa fica se todas as contas pendentes forem pagas e recebidas.</td></tr>
+        <tr><td><strong>Categoria</strong></td><td>O grupo da conta (combustível, manutenção, fretes, salários…), usado nos gráficos.</td></tr>
+        <tr><td><strong>Financiamento</strong></td><td>Compra parcelada. Cada parcela vira uma conta pendente no seu mês.</td></tr>
+        <tr><td><strong>Frete</strong></td><td>O valor cobrado do cliente pela viagem.</td></tr>
+        <tr><td><strong>Sessão</strong></td><td>O tempo em que você fica conectado sem precisar entrar de novo (7 dias sem uso).</td></tr>
+    </tbody>
+</table>
+
+<script src="marcas.js"></script>
+</body>
+</html>

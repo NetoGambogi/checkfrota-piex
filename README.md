@@ -9,7 +9,7 @@ Sistema de gestão de frota para pequenas transportadoras. O **app** (Android e 
 
 Documentos complementares:
 
-- [`docs/manual-usuario/Manual-do-Usuario-CheckFrota.pdf`](docs/manual-usuario/Manual-do-Usuario-CheckFrota.pdf): **manual do usuário** (gestor e motorista), com prints de todas as telas. O fonte é o `manual.html` da mesma pasta, e o PDF é gerado com `python gerar-pdf.py` (requer `pip install pypdf` e o Microsoft Edge ou o Chrome)
+- **Manuais do usuário**, um por perfil, com prints das telas: [Administrador](docs/manual-usuario/Manual-do-Administrador-CheckFrota.pdf) (completo), [Gestor de frota](docs/manual-usuario/Manual-do-Gestor-de-Frota-CheckFrota.pdf), [Financeiro](docs/manual-usuario/Manual-do-Financeiro-CheckFrota.pdf) e [Motorista](docs/manual-usuario/Manual-do-Motorista-CheckFrota.pdf). Os fontes são os `manual-*.html` de `docs/manual-usuario`, e os PDFs são gerados com `python gerar-pdf.py` (todos) ou `python gerar-pdf.py motorista frota` (só os perfis informados). Requer `pip install pypdf` e o Microsoft Edge ou o Chrome
 - [`checkfrota-api/ROLES-E-ACESSO.md`](checkfrota-api/ROLES-E-ACESSO.md): controle de acesso por perfil no backend
 - [`checkfrota-front/ROLES-E-ACESSO.md`](checkfrota-front/ROLES-E-ACESSO.md): telas e botões por perfil no app
 - [`NOTIFICACOES.md`](NOTIFICACOES.md): quais ações geram notificação e quem recebe

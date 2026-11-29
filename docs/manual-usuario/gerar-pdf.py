@@ -1,11 +1,12 @@
-"""Gera o PDF do manual a partir do manual.html usando o Microsoft Edge (ou Chrome) em modo headless.
+"""Gera os PDFs dos manuais (um por perfil) usando o Microsoft Edge (ou Chrome) em modo headless.
 
 Uso (na pasta docs/manual-usuario):
     pip install pypdf
-    python gerar-pdf.py
+    python gerar-pdf.py                    # todos os manuais
+    python gerar-pdf.py motorista frota    # só os perfis informados
 
-São duas passadas: a primeira descobre em que página caiu cada título (pelos marcadores do PDF)
-e a segunda grava esses números no índice. O resultado é o Manual-do-Usuario-CheckFrota.pdf.
+São duas passadas por manual: a primeira descobre em que página caiu cada título (pelos marcadores
+do PDF) e a segunda grava esses números no índice.
 """
 
 import os
@@ -18,9 +19,15 @@ from pathlib import Path
 from pypdf import PdfReader
 
 PASTA = Path(__file__).resolve().parent
-ORIGEM = PASTA / "manual.html"
 TEMP_HTML = PASTA / "_manual.tmp.html"
-SAIDA = PASTA / "Manual-do-Usuario-CheckFrota.pdf"
+
+# perfil -> (HTML de origem, PDF gerado)
+MANUAIS = {
+    "administrador": ("manual-administrador.html", "Manual-do-Administrador-CheckFrota.pdf"),
+    "frota": ("manual-frota.html", "Manual-do-Gestor-de-Frota-CheckFrota.pdf"),
+    "financeiro": ("manual-financeiro.html", "Manual-do-Financeiro-CheckFrota.pdf"),
+    "motorista": ("manual-motorista.html", "Manual-do-Motorista-CheckFrota.pdf"),
+}
 
 NAVEGADORES = [
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
@@ -91,29 +98,40 @@ def preencher_indice(html: str, paginas: dict[str, int]) -> str:
     return re.sub(r'(<span class="pg" data-titulo="([^"]+)">)[^<]*</span>', trocar, html)
 
 
-def main() -> None:
-    sys.stdout.reconfigure(encoding="utf-8")
-    html = ORIGEM.read_text(encoding="utf-8")
+def gerar(origem: Path, saida: Path) -> None:
+    html = origem.read_text(encoding="utf-8")
 
-    print("1ª passada: descobrindo as páginas...")
+    print(f"{origem.name}: 1ª passada, descobrindo as páginas...")
     TEMP_HTML.write_text(html, encoding="utf-8")
-    imprimir(TEMP_HTML, SAIDA)
-    paginas = paginas_dos_titulos(SAIDA)
+    imprimir(TEMP_HTML, saida)
+    paginas = paginas_dos_titulos(saida)
 
-    print("2ª passada: gravando o índice...")
+    print(f"{origem.name}: 2ª passada, gravando o índice...")
     TEMP_HTML.write_text(preencher_indice(html, paginas), encoding="utf-8")
-    imprimir(TEMP_HTML, SAIDA)
+    imprimir(TEMP_HTML, saida)
 
     # Confere se o índice não mudou a paginação
-    if paginas_dos_titulos(SAIDA) != paginas:
+    if paginas_dos_titulos(saida) != paginas:
         print("  a paginação mudou com o índice; 3ª passada...")
-        paginas = paginas_dos_titulos(SAIDA)
+        paginas = paginas_dos_titulos(saida)
         TEMP_HTML.write_text(preencher_indice(html, paginas), encoding="utf-8")
-        imprimir(TEMP_HTML, SAIDA)
+        imprimir(TEMP_HTML, saida)
 
     TEMP_HTML.unlink(missing_ok=True)
-    total = len(PdfReader(str(SAIDA)).pages)
-    print(f"Pronto: {SAIDA.name} ({total} páginas)")
+    total = len(PdfReader(str(saida)).pages)
+    print(f"Pronto: {saida.name} ({total} páginas)")
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    perfis = sys.argv[1:] or list(MANUAIS)
+    desconhecidos = [p for p in perfis if p not in MANUAIS]
+    if desconhecidos:
+        sys.exit(f"Perfil desconhecido: {', '.join(desconhecidos)}. Use: {', '.join(MANUAIS)}.")
+
+    for perfil in perfis:
+        origem, saida = MANUAIS[perfil]
+        gerar(PASTA / origem, PASTA / saida)
 
 
 if __name__ == "__main__":
